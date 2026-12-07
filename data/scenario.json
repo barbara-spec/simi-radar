@@ -1,0 +1,41 @@
+{
+  "reports": [
+    {
+      "id": "first",
+      "name": "Analyse DCE",
+      "date": "2026-12-01",
+      "status": "published"
+    },
+    {
+      "id": "second",
+      "name": "Analyse des marchés",
+      "date": "2027-02-15",
+      "status": "waiting_for_documents",
+      "documentsDue": "2027-02-10"
+    }
+  ],
+  "expert": {
+    "name": "Rachid",
+    "fullName": "Rachid Hentour",
+    "initials": "RH",
+    "role": "Votre expert Freeda",
+    "wordFirstReview": "Le DCE est solide sur l'essentiel : la sécurité incendie, l'accessibilité et le PLU sont bien traités. Trois risques sont à reprendre avant de lancer la consultation : le bâtiment F dépasse la hauteur autorisée, le niveau du sous-sol n'est pas le même pour l'architecte et le BET structure, et la toiture du local vélos ne respecte plus le permis. Les autres risques sont des écarts entre pièces, à aligner pour que toutes les entreprises chiffrent le même projet."
+  },
+  "documentsRachidNeeds": {
+    "newRequests": [],
+    "missingAtPreviousCheck": []
+  },
+  "outcomesOutsideThisMilestone": {
+    "verifiedEarlier": [],
+    "notYetInScope": [
+      [
+        "Vos marchés de travaux reprennent le DCE",
+        "Analyse des marchés · février 2027"
+      ],
+      [
+        "Votre livraison est conforme à la notice",
+        "Livraison · 2028"
+      ]
+    ]
+  }
+}

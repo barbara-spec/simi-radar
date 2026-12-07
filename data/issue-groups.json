@@ -1,0 +1,118 @@
+[
+  {
+    "id": "hauteur-batiment-f",
+    "title": "Le bâtiment F dépasse de 1,12 m la hauteur autorisée",
+    "findings": [
+      "I-05"
+    ],
+    "summary": "Au DCE, l'acrotère du bâtiment F est monté à +142,18 NGF : c'est [1,10 m de plus que le permis, et 1,12 m au-dessus du plafond du PLU](I-05). Le PLU de la zone 1AUA-a n'admet aucun dépassement pour les acrotères.\n\nC'est le risque le plus important de cette analyse : en l'état, le bâtiment dessiné au DCE n'est plus celui qui a été autorisé. Il faut reprendre l'altimétrie du bâtiment F avant de lancer la consultation, sinon les entreprises chiffreront un bâtiment qui ne peut pas être construit tel quel.",
+    "people": [
+      "Architecte",
+      "BET structure",
+      "Maître d'ouvrage"
+    ]
+  },
+  {
+    "id": "niveau-sous-sol",
+    "title": "L'architecte et le BET structure ne placent pas le sous-sol au même niveau",
+    "findings": [
+      "I-08"
+    ],
+    "summary": "Deux disciplines ne travaillent pas sur le même niveau de référence : [l'architecte place le sous-sol à +123,51 NGF, le BET structure à 122,45 NGF](I-08). Plus d'un mètre d'écart, sur le niveau le plus bas du projet.\n\nTout le reste en découle : terrassements, fondations, rampe du parking, raccordements. L'architecte et le BET structure doivent arrêter une cote ensemble, puis mettre à jour le plan, les coupes et la note avant la consultation.",
+    "people": [
+      "Architecte",
+      "BET structure",
+      "Géotechnicien"
+    ]
+  },
+  {
+    "id": "toiture-local-velos",
+    "title": "La toiture du local vélos ne respecte pas le permis",
+    "findings": [
+      "I-11"
+    ],
+    "summary": "Le permis a été accordé avec un local vélos couvert en bac acier nervuré. Le CCTP couverture décrit [une toiture en aluminium à joints debout](I-11) : un autre matériau, et un autre aspect que celui autorisé.\n\nLa toiture est un ouvrage visible et coûteux : la corriger après coup pour revenir au permis serait très pénalisant. C'est au CCTP de revenir au permis, avant la consultation.",
+    "people": [
+      "Architecte",
+      "Maître d'ouvrage",
+      "Économiste"
+    ]
+  },
+  {
+    "id": "emergences-toiture",
+    "title": "Les équipements en toiture sont trop rapprochés",
+    "findings": [
+      "I-02",
+      "I-03",
+      "I-04"
+    ],
+    "summary": "Sur les toitures, les sorties de ventilation, le moteur VMC et l'exutoire de désenfumage sont dessinés trop près les uns des autres. [Au bâtiment E](I-02), la ventilation haute touche presque le moteur VMC ; [au bâtiment F](I-03), elle est posée contre l'acrotère. [Au bâtiment D](I-04), la ventilation de la circulation n'est pas dessinée du tout.\n\nCes distances laissent la place de réaliser l'étanchéité autour de chaque équipement. Il faut les réimplanter avec le BET fluides avant la consultation du lot étanchéité.",
+    "people": [
+      "Architecte",
+      "BET fluides",
+      "Bureau de contrôle"
+    ]
+  },
+  {
+    "id": "allees-pietonnes",
+    "title": "Les allées piétonnes ne sont pas décrites de la même façon",
+    "findings": [
+      "I-07"
+    ],
+    "summary": "Le CCTP VRD contredit à la fois un plan et le permis : le plan de revêtements prévoit du béton désactivé, alors que [le CCTP décrit des dalles de granit en pleine terre](I-07).\n\nCe n'est pas qu'une question d'aspect : les deux revêtements n'ont pas la même perméabilité, et le permis a été accordé avec une surface de pleine terre calculée sur l'un d'eux. Le paysagiste et le BET VRD doivent arrêter un revêtement, puis mettre le plan et le CCTP en cohérence.",
+    "people": [
+      "Paysagiste",
+      "BET VRD",
+      "Architecte"
+    ]
+  },
+  {
+    "id": "menuiseries",
+    "title": "Les fenêtres ne sont pas du même matériau selon les pièces",
+    "findings": [
+      "I-10"
+    ],
+    "summary": "Trois pièces, trois réponses : la notice vendue aux acquéreurs promet de l'aluminium, [le CCTP décrit du bois, et la nomenclature « bois ou bois alu »](I-10).\n\nLe choix n'est pas neutre : le label biosourcé visé compte sur des fenêtres en bois. Le maître d'ouvrage doit trancher, puis toutes les pièces doivent être mises en cohérence, notice comprise.",
+    "people": [
+      "Maître d'ouvrage",
+      "Architecte",
+      "BET environnement"
+    ]
+  },
+  {
+    "id": "colonne-seche",
+    "title": "La colonne sèche n'est pas dessinée dans les escaliers des étages",
+    "findings": [
+      "I-01"
+    ],
+    "summary": "Les bâtiments D et F sont en 3ᵉ famille B : chaque escalier doit avoir sa colonne sèche, avec une prise à chaque étage. Elle est bien prévue au rez-de-chaussée, mais [son repère disparaît des plans d'étage](I-01).\n\nC'est un oubli de représentation plus qu'un défaut de conception : il suffit de reporter la colonne sèche sur les plans R+1 à R+4 avant la consultation.",
+    "people": [
+      "Architecte",
+      "BET fluides"
+    ]
+  },
+  {
+    "id": "garde-corps",
+    "title": "Les garde-corps ne sont pas les mêmes au CCTP et sur les façades",
+    "findings": [
+      "I-06"
+    ],
+    "summary": "Le CCTP du lot serrurerie décrit [des garde-corps tout en verre](I-06), alors que les façades les dessinent en acier thermolaqué.\n\nL'écart est simple à corriger, mais il faut trancher avant la consultation : c'est le CCTP qui fera foi pour les entreprises. L'architecte choisit, puis met le CCTP et les façades en cohérence.",
+    "people": [
+      "Architecte",
+      "Économiste"
+    ]
+  },
+  {
+    "id": "murs-pieces-humides",
+    "title": "Les murs des pièces humides ne sont pas ceux promis aux acquéreurs",
+    "findings": [
+      "I-09"
+    ],
+    "summary": "Dans les salles de bains et salles d'eau, [le tableau de finition prévoit de la peinture, la notice acquéreurs un revêtement vinylique](I-09).\n\nLa notice a été remise aux acquéreurs avec leur contrat : c'est elle qui fixe ce qui doit être livré. Le tableau de finition doit être aligné sur la notice.",
+    "people": [
+      "Architecte",
+      "Maître d'ouvrage"
+    ]
+  }
+]

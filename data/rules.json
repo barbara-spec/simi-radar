@@ -1,0 +1,248 @@
+{
+  "reglementaire": [
+    {
+      "t": "Colonne sèche dans l'escalier",
+      "d": "Les habitations de la troisième famille B et de la quatrième famille doivent comporter une colonne sèche de 65 millimètres par escalier. Cette colonne sèche doit être munie d'une prise de 40 millimètres par niveau ou d'une prise double de 40 millimètres dans le cas de niveau desservant des logements en « duplex ». Les colonnes sèches doivent être conformes à la norme française en vigueur et leurs prises placées à l'intérieur des sas lorsqu'il en existe.",
+      "s": "Arrêté du 31 janvier 1986, art. 98",
+      "c": "Sécurité incendie",
+      "ev": []
+    },
+    {
+      "t": "Distance minimale entre ouvrages émergents (édicules, équipements)",
+      "d": "DTU 43.1 §5.4.1 — Implantation : « La distance minimale entre ouvrages émergents voisins définie dans la norme P 10-203-1 (Référence DTU 20-12), doit être respectée. Elle est rappelée dans la figure 1 en fonction de la dimension en vis-à-vis de l'équipement. » Figure 1 : « l < 0,40 m → d = 0,25 m ; 0,40 ≤ l ≤ 1,20 m → d = 0,50 m ; l > 1,20 m → d = 1,00 m. » « Dans le cas de pente > 5 %, la longueur des équipements est limitée à 10 m. »",
+      "s": "DTU 43.1, § 5.4.1 (fig. 1)",
+      "c": "Règles de construction (DTU)",
+      "ev": []
+    },
+    {
+      "t": "Cohérence des hauteurs déclarées (faîtage, acrotère, attiques) PC vs DCE",
+      "d": "Les hauteurs maximales déclarées dans le dossier de PC (Cerfa, plans façades, coupes PC) doivent être strictement cohérentes avec les hauteurs cotées sur les coupes et façades du DCE. Le respect des plafonds de hauteur du PLU et des prospects (R.111-18 et suivants du CU) en dépend.",
+      "s": "PLU zone 1AUA-a, art. 3.2.2",
+      "c": "Permis de construire vs DCE",
+      "ev": []
+    },
+    {
+      "t": "Colonne sèche 3ᵉ B/4ᵉ — raccord d'alimentation en façade à < 10 m de l'entrée",
+      "d": "Le raccord d'alimentation de la colonne sèche doit être situé en façade à moins de 10 mètres d'une entrée du bâtiment.",
+      "s": "Article 98",
+      "c": "Sécurité incendie",
+      "ev": [],
+      "note": "Les plans RDC / réseaux représentent les repères CS ainsi que les mentions “Raccord Colonne Sèche” en façade, avec des indications de distance <10 m et <5 m à proximité des accès."
+    },
+    {
+      "t": "Encloisonnement des escaliers en 3ᵉ famille — aucun local ouvrant sur l'escalier",
+      "d": "Dans les habitations de troisième famille, les escaliers doivent être établis dans une cage dont toutes les parois non situées en façade sont coupe-feu de degré une heure, à l'exception des impostes ou occulus qui peuvent être pare-flammes de degré une heure.\n\nLes blocs-portes aménagés dans ces parois doivent être pare-flammes de degré une demi-heure, leur porte doit être munie d'un ferme-porte et s'ouvrir dans le sens de la sortie en venant des logements. Aucun local ne doit s'ouvrir sur ces escaliers.",
+      "s": "Arrêté du 31 janvier 1986, art. 20",
+      "c": "Sécurité incendie",
+      "ev": [],
+      "note": "Aucun local ne s'ouvre sur les escaliers.",
+      "highlight": true,
+      "subject": "Escaliers",
+      "provides": "Aucun local ne s'ouvre sur les escaliers encloisonnés.",
+      "providesRef": "020103 – Plan R+1"
+    },
+    {
+      "t": "Distance maximale à un escalier ou une issue dans un parc — 25 ou 40 m",
+      "d": "A chaque niveau le ou les escaliers doivent être disposés de façon que les usagers n'aient pas à parcourir :\n- plus de 40 mètres pour atteindre une issue ou un escalier s'ils ont le choix entre plusieurs;\n- plus de 25 mètres pour atteindre l'escalier s'il n'y en a qu'un ou s'ils se trouvent dans une partie de l'établissement formant cul-de-sac.",
+      "s": "Arrêté du 31 janvier 1986, art. 87",
+      "c": "Sécurité incendie",
+      "ev": [],
+      "note": "Toutes les places sont à moins de 25 m d'un escalier, cette disposition est conforme.",
+      "highlight": true,
+      "subject": "Évacuation du parking",
+      "provides": "Toutes les places sont à moins de 25 m d'un escalier.",
+      "providesRef": "020101 – Plan R-1"
+    },
+    {
+      "t": "Colonne sèche — prises placées à l'intérieur du sas lorsqu'il en existe",
+      "d": "Les habitations de la troisième famille B et de la quatrième famille doivent comporter une colonne sèche de 65 millimètres par escalier. […] Les colonnes sèches doivent être conformes à la norme française en vigueur et leurs prises placées à l'intérieur des sas lorsqu'il en existe.",
+      "s": "Arrêté du 31 janvier 1986, art. 98",
+      "c": "Sécurité incendie",
+      "ev": [],
+      "note": "En l'absence de sas devant les escaliers, cette disposition n'est pas applicable.",
+      "na": true
+    },
+    {
+      "t": "Cheminement accessible extérieur — largeur 1,20 m",
+      "d": "Article 2 — II, 2°, b) Profil en travers :\nLa largeur minimale du cheminement accessible doit être de 1,20 m libre de tout obstacle afin de faciliter les croisements.\nLorsqu'un rétrécissement ponctuel ne peut être évité, la largeur minimale du cheminement peut, sur une faible longueur, être comprise entre 0,90 m et 1,20 m de manière à laisser le passage pour une personne en fauteuil roulant.\nLe cheminement doit être conçu et mis en œuvre de manière à éviter la stagnation d'eau.\nLorsqu'un dévers est nécessaire, il doit être inférieur ou égal à 2 %.",
+      "s": "Arrêté 24/12/2015, art. 2 — II, 2°, b)",
+      "c": "Accessibilité (PMR)",
+      "ev": [],
+      "note": "La largeur du cheminement extérieur respecte la largeur minimale réglementaire de 1,20 m."
+    },
+    {
+      "t": "Circulations intérieures des parties communes — largeur 1,20 m",
+      "d": "Article 5 — Dispositions relatives aux circulations intérieures horizontales des parties communes.\nII. - Caractéristiques minimales :\nLes circulations intérieures horizontales doivent répondre aux exigences applicables au cheminement extérieur accessible visées à l'article 2, à l'exception des dispositions concernant :\n- l'aménagement d'espaces de manœuvre avec possibilité de demi-tour pour une personne circulant en fauteuil roulant ;\n- le repérage et le guidage ;\n- le passage libre sous les obstacles en hauteur mentionné au 3° du II de l'article 2, qui est réduit à 2 m dans les parcs de stationnement et les accès aux caves.\n\nArticle 2 — II, 2°, b) Profil en travers :\nLa largeur minimale du […]",
+      "s": "Arrêté du 24 décembre 2015, art. 5",
+      "c": "Accessibilité (PMR)",
+      "ev": [],
+      "note": "La largeur  intérieures des parties communes respecte la largeur minimale réglementaire de 1,20 m."
+    },
+    {
+      "t": "Emprise au sol maximale",
+      "d": "Vérifier que l'emprise au sol du projet respecte le maximum autorisé.",
+      "s": "Règlement du PLU, zone 1AUA, art. 3.1",
+      "c": "Analyse de zonage (PLU)",
+      "ev": [],
+      "note": "Le projet respecte l’emprise au sol maximale du PLU : 1 327,3 m² projetés pour 1 553,6 m² autorisés.",
+      "highlight": true,
+      "subject": "Emprise au sol",
+      "provides": "1 327,3 m² projetés pour 1 553,6 m² autorisés par le PLU.",
+      "providesRef": "PLU – Règlement de la zone 1AUA · art. 3.1"
+    },
+    {
+      "t": "Stationnement véhicules — nombre de places par logement",
+      "d": "Vérifier le nombre de places de stationnement par logement exigé.",
+      "s": "Règlement du PLU, zone 1AUA, stationnement",
+      "c": "Analyse de zonage (PLU)",
+      "ev": [],
+      "note": "Pour 48 logements, le minimum PLU est 62,4 places, soit 63 places. Le PC prévoit 64 places au total.",
+      "highlight": true,
+      "subject": "Stationnement",
+      "provides": "64 places prévues pour 63 exigées pour 48 logements.",
+      "providesRef": "PLU – Règlement de la zone 1AUA · stationnement"
+    },
+    {
+      "t": "Bruits de choc L'nT,w ≤ 58 dB dans toute pièce principale",
+      "d": "La constitution des parois horizontales, y compris les revêtements de sol, et des parois verticales doit être telle que le niveau de pression pondéré du bruit de choc standardisé, L'nT,w, perçu dans chaque pièce principale d'un logement donné, ne dépasse pas 58 décibels, lorsque des impacts sont produits sur le sol des locaux extérieurs à ce logement, à l'exception des balcons et loggias non situés immédiatement au-dessus d'une pièce principale, des escaliers dans le cas où un ascenseur dessert le bâtiment, et des locaux techniques.",
+      "s": "Arrêté du 30 juin 1999, art. 4",
+      "c": "Acoustique",
+      "ev": [],
+      "note": "Bruits de chocs limités à L'nT,w ≤ 58 dB dans les pièces principales chapes flottantes sur sous-couche acoustique (ΔLw ≥ 19 dB) prescrites sur l'ensemble des niveaux. Conforme à l'Article 4."
+    },
+    {
+      "t": "Besoin bioclimatique conventionnel (Bbio_max)",
+      "d": "Le besoin bioclimatique du bâtiment, exprimé en points, doit être inférieur ou égal à un Bbio_max modulé selon la typologie, la zone climatique, l'altitude et la surface. Le Bbio caractérise les besoins en chauffage, refroidissement et éclairage indépendamment des systèmes.",
+      "s": "Arrêté du 4 août 2021, art. 12 ; Annexe III §3",
+      "c": "Environnementale",
+      "ev": [],
+      "note": "Bbio conforme sur les deux bâtiments (DE : 71,5 ≤ 72,1 ; F : 71,4 ≤ 72,2). Marge très faible tout évolution architecturale impose un RSEE actualisé.",
+      "highlight": true,
+      "subject": "RE2020 (Bbio)",
+      "provides": "Bbio conforme : 71,5 ≤ 72,1 (D-E) et 71,4 ≤ 72,2 (F).",
+      "providesRef": "Notice RE2020"
+    }
+  ],
+  "coordination": [
+    {
+      "t": "Cohérence des garde-corps et dispositifs de protection collective",
+      "d": "Les garde-corps (intérieurs, extérieurs, balcons, terrasses, escaliers) doivent être identiques en hauteur, dimensionnement et caractéristiques (matériaux, espacement des barreaux, zone de sécurité) entre le CCTP du lot serrurerie/métallerie/menuiserie, les coupes/façades et les détails graphiques. Hauteur conforme à la norme NF P01-012.",
+      "s": "NF P01-012 · CCTP et plans",
+      "c": "Pièces graphiques vs pièces écrites",
+      "ev": []
+    },
+    {
+      "t": "Cohérence des revêtements de sol extérieurs (perméabilité, matériaux) PC vs DCE",
+      "d": "La nature des revêtements de sol extérieurs (béton, pavé drainant, enrobé, gravier, dalles sur plots, gazon renforcé) et leur degré de perméabilité déclarés dans le PC doivent correspondre au CCTP VRD du DCE et au plan VRD.",
+      "s": "PC, CCTP VRD et plan de revêtements",
+      "c": "Permis de construire vs DCE",
+      "ev": []
+    },
+    {
+      "t": "Cohérence géométrique : surfaces, hauteurs et cotes",
+      "d": "Les surfaces (utiles, habitables, SHAB, SDP), les hauteurs sous plafond, et les cotes en plan et coupe annoncées dans le CCTP, le tableau de surfaces et la notice descriptive doivent être cohérentes entre elles et avec les valeurs portées sur les documents graphiques (plans cotés, coupes, façades, tableau de surfaces graphique).",
+      "s": "Plans, coupes et notes des BET",
+      "c": "Pièces graphiques vs pièces écrites",
+      "ev": []
+    },
+    {
+      "t": "Cohérence du nombre total de logements PC vs DCE",
+      "d": "Le nombre total de logements déclaré dans le Cerfa PC et la notice architecturale PC4 doit être identique à celui figurant dans les pièces du DCE (CCTP architecte, plans des niveaux, DPGF, lots techniques).",
+      "s": "PC et DCE",
+      "c": "Permis de construire vs DCE",
+      "ev": [],
+      "note": "Aucune incohérence de nombre total de logements PC vs DCE n’est identifiée."
+    },
+    {
+      "t": "Cohérence du nombre et de la surface des places de stationnement PC vs DCE",
+      "d": "Le nombre de places de stationnement déclaré dans le Cerfa PC (réparties en places VL banalisées, PMR, vélos, deux-roues motorisés) et leurs dimensions doivent correspondre aux plans de niveau et VRD du DCE, et au CCTP serrurerie/VRD. Le respect du PLU sur le ratio places/logement doit être vérifié.",
+      "s": "PC et DCE",
+      "c": "Permis de construire vs DCE",
+      "ev": [],
+      "note": "Le nombre et les dimensions des places de stationnement sont globalement cohérents entre le PC et le DCE."
+    },
+    {
+      "t": "Cohérence du dispositif de gestion des eaux pluviales PC vs DCE",
+      "d": "Le dispositif de gestion des eaux pluviales (bassin de rétention, noues d'infiltration, citerne, débit de fuite) déclaré dans la notice PC et le dossier loi sur l'eau / DLE doit correspondre aux plans VRD et au CCTP du DCE (assainissement / VRD).",
+      "s": "PC et DCE",
+      "c": "Permis de construire vs DCE",
+      "ev": [],
+      "note": "Le dispositif EP est bien identifié et cohérent PC vs DCE.",
+      "highlight": true,
+      "subject": "Eaux pluviales",
+      "provides": "Le même dispositif d'eaux pluviales au PC et au DCE.",
+      "providesRef": "CCTP Lot 21 – VRD"
+    },
+    {
+      "t": "Cohérence des VRD et aménagements extérieurs",
+      "d": "Les ouvrages de VRD (voirie, réseaux humides, réseaux secs, espaces verts, mobilier urbain) décrits au CCTP des lots VRD/paysage doivent être cohérents avec les plans masse, plans VRD et plans des aménagements extérieurs (tracés, niveaux, sections de tuyaux, regards, essences végétales).",
+      "s": "CCTP VRD et plans VRD",
+      "c": "Pièces graphiques vs pièces écrites",
+      "ev": [],
+      "note": "Les prescriptions VRD et aménagements extérieurs sont cohérentes entre les pièces écrites et les pièces graphiques."
+    },
+    {
+      "t": "Cohérence thermique et exigences RE2020",
+      "d": "Les caractéristiques thermiques (résistance R des parois, performances U des vitrages et menuiseries, traitement des ponts thermiques, ventilation associée) déclarées dans le RSEE/notice thermique et le CCTP des lots concernés doivent être strictement cohérentes avec les coupes de façade et les détails d'exécution thermique.",
+      "s": "Notice RE2020, CCTP et plans",
+      "c": "Pièces graphiques vs pièces écrites",
+      "ev": [],
+      "note": "Les hypothèses thermiques sont cohérentes entre la notice RE2020, le plan de repérage des isolants et les CCTP principaux."
+    }
+  ],
+  "programme": [
+    {
+      "t": "Cohérence des revêtements de mur",
+      "d": "Les revêtements muraux prescrits par le CCTP des lots concernés (peinture, faïence, papier peint, panneaux décoratifs, doublages, lambris, etc.) doivent correspondre par typologie, localisation et performances (classement feu, lessivabilité, classement humidité dans pièces humides) aux indications portées sur les plans de revêtements muraux et la légende graphique.",
+      "s": "CCTP, tableau de finition et notice",
+      "c": "Pièces graphiques vs pièces écrites",
+      "ev": []
+    },
+    {
+      "t": "Cohérence des menuiseries extérieures et intérieures",
+      "d": "Le carnet de menuiseries (tableau de repérage) et le CCTP du lot menuiseries doivent être cohérents : chaque menuiserie repérée sur les plans (codes alphanumériques) doit figurer au tableau de menuiseries avec des dimensions, performances (Uw, Sw, Rw), matériaux et quincailleries identiques à celles décrites au CCTP.",
+      "s": "CCTP Lot 10 et carnet de menuiseries",
+      "c": "Pièces graphiques vs pièces écrites",
+      "ev": []
+    },
+    {
+      "t": "Cohérence du matériau, de la pente et du coloris de couverture PC vs DCE",
+      "d": "Le matériau de couverture (tuiles, zinc, bac acier, étanchéité bitumineuse, étanchéité avec protection gravillonnée…), la pente et le coloris décrits dans la notice PC4 et représentés sur les coupes/façades doivent être strictement conformes au CCTP lot couverture/étanchéité du DCE.",
+      "s": "Notice PC4, façades et CCTP couverture",
+      "c": "Permis de construire vs DCE",
+      "ev": []
+    },
+    {
+      "t": "Cohérence des matériaux de façade (parements, vêture, ITE) PC vs DCE",
+      "d": "Les matériaux principaux des façades décrits dans la notice architecturale PC (PC4) et représentés sur les plans façades doivent correspondre strictement aux matériaux spécifiés dans le CCTP du lot façade / ITE / parements du DCE et reflétés dans la DPGF.",
+      "s": "Notice PC4, façades et CCTP",
+      "c": "Permis de construire vs DCE",
+      "ev": [],
+      "note": "Aucun changement substantiel de matériau de façade n’est identifié entre PC et DCE."
+    },
+    {
+      "t": "Cohérence des teintes et coloris de façade PC vs DCE",
+      "d": "Les teintes (nuancier RAL ou nuancier territorial) figurant sur les vues en couleur des façades du PC (PC6 et nuancier annexe) et dans la notice descriptive doivent correspondre strictement à la palette architecturale couleurs (PAC) ou au CCTP du DCE.",
+      "s": "Notice PC4, façades et CCTP",
+      "c": "Permis de construire vs DCE",
+      "ev": [],
+      "note": "La cohérence des teintes et coloris de façade est globalement assurée entre le PC et le DCE."
+    },
+    {
+      "t": "Cohérence des occultations extérieures (volets, BSO, persiennes) PC vs DCE",
+      "d": "Le type d'occultation (volet roulant intégré, volet roulant en saillie, brise-soleil orientable, persienne) et leur coloris déclarés dans la notice PC et représentés sur les façades doivent correspondre à ceux du CCTP menuiseries / lot occultations du DCE.",
+      "s": "Notice PC4, façades et CCTP",
+      "c": "Permis de construire vs DCE",
+      "ev": [],
+      "note": "Les occultations extérieures prévues au DCE sont cohérentes avec le PC. Le PC prévoit des occultations par volets roulants en aluminium laqué, de teinte similaire aux garde-corps, eux-mêmes décrits en couleur champagne. Le DCE reprend le même principe."
+    },
+    {
+      "t": "Cohérence des SHAB unitaires (par logement) PC vs DCE",
+      "d": "La SHAB de chaque logement (telle que figurant dans le tableau détaillé du PC) doit être cohérente avec la SHAB recalculable sur les plans archi DCE cotés. Une divergence ≥ 5 % sur un logement individuel justifie une analyse.",
+      "s": "PC17 et plans de vente",
+      "c": "Permis de construire vs DCE",
+      "ev": [],
+      "note": "La cohérence des SHAB unitaires entre le PC et le DCE est respectée. Le PC présente les SHAB par logement dans le tableau, avec une SHAB totale de 3182,6 m² et une répartition sur 48 logements."
+    }
+  ]
+}

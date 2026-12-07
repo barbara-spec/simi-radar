@@ -1,0 +1,50 @@
+[
+  {
+    "id": "incendie",
+    "name": "Sécurité incendie · Arrêté du 31 janv. 1986",
+    "ref": "Habitations, 3ᵉ famille B · art. 20, 87 et 98",
+    "prefixes": ["Arrêté du 31 janvier 1986", "Article 98"]
+  },
+  {
+    "id": "accessibilite",
+    "name": "Accessibilité · Arrêté du 24 déc. 2015",
+    "ref": "Bâtiments d'habitation neufs · art. 2 et 5",
+    "prefixes": ["Arrêté 24/12/2015", "Arrêté du 24 décembre 2015"]
+  },
+  {
+    "id": "plu",
+    "name": "PLU · zone 1AUA",
+    "ref": "Zone 1AUA-a · art. 3.1 et 3.2.2",
+    "prefixes": ["PLU", "Règlement du PLU"]
+  },
+  {
+    "id": "acoustique",
+    "name": "Acoustique · Arrêté du 30 juin 1999",
+    "ref": "Bâtiments d'habitation · art. 4",
+    "prefixes": ["Arrêté du 30 juin 1999"]
+  },
+  {
+    "id": "re2020",
+    "name": "RE2020 · Arrêté du 4 août 2021",
+    "ref": "Art. 12 et annexe III § 3 · Bbio_max",
+    "prefixes": ["Arrêté du 4 août 2021"]
+  },
+  {
+    "id": "dtu",
+    "name": "DTU et normes",
+    "ref": "DTU 43.1 § 5.4.1 · NF P01-012",
+    "prefixes": ["DTU", "NF P01-012"]
+  },
+  {
+    "id": "pc",
+    "name": "Permis de construire",
+    "ref": "Pièces PC1 à PC17 du permis délivré",
+    "prefixes": ["PC", "Notice PC4"]
+  },
+  {
+    "id": "dce",
+    "name": "Pièces du DCE",
+    "ref": "CCTP, plans, notes des BET et notice RE2020",
+    "prefixes": ["CCTP", "Plans", "Notice RE2020"]
+  }
+]

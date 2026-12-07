@@ -1,0 +1,26 @@
+[
+  {
+    "id": "reglementaire",
+    "name": "Réglementaire",
+    "kind": "Permis, contrôle technique et réception",
+    "protects": "Votre projet respecte la réglementation",
+    "whyItMatters": "Une non-conformité réglementaire peut bloquer la réception, faire émettre un avis défavorable du contrôleur technique ou imposer des travaux après coup.",
+    "rules": 13
+  },
+  {
+    "id": "coordination",
+    "name": "Coordination",
+    "kind": "Cohérence entre les pièces du DCE",
+    "protects": "Toutes vos pièces disent la même chose",
+    "whyItMatters": "Quand les pièces se contredisent, chaque entreprise chiffre sa propre version : avenants, retards et reprises en chantier.",
+    "rules": 8
+  },
+  {
+    "id": "programme",
+    "name": "Cahier des charges / Programme",
+    "kind": "Permis, programme et notice acquéreurs",
+    "protects": "Vous livrez ce qui a été autorisé et vendu",
+    "whyItMatters": "Un écart avec le permis ou avec la notice remise aux acquéreurs expose à un permis modificatif ou à des réclamations à la livraison.",
+    "rules": 7
+  }
+]

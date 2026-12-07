@@ -1,0 +1,365 @@
+[
+  {
+    "id": "E-01",
+    "rule": "reglementaire-2",
+    "ev": "",
+    "o": "reglementaire",
+    "g": 4,
+    "title": "Le plan compte 36 places, la notice en déclare 33",
+    "ref": "Arrêté du 25 juin 1980, art. N 2",
+    "required": "En restauration assise, l'effectif est déclaré par le maître d'ouvrage, dans la limite d'une personne pour 2 m², et correspond aux places réellement aménagées.",
+    "found": "La notice de sécurité déclare 33 places en salle et 16 personnes de personnel, soit 49 personnes. Le plan de sécurité RDC dessine 36 places : l'effectif réel atteint 52 personnes.",
+    "consequence": "Au-delà de 50 personnes, les dégagements changent de régime et les portes doivent s'ouvrir dans le sens de la sortie : l'évacuation est dimensionnée sur un effectif trop bas.",
+    "todo": "",
+    "who": [
+      "Architecte",
+      "Exploitant",
+      "Bureau de contrôle"
+    ],
+    "docs": [
+      {
+        "k": "erp-securite-rdc",
+        "x": 22,
+        "y": 53.5,
+        "w": 12,
+        "h": 6,
+        "note": "Plan de sécurité RDC : 36 places dessinées en salle.",
+        "quote": "36 Places"
+      },
+      {
+        "k": "erp-notice-2",
+        "x": 6.5,
+        "y": 33,
+        "w": 93,
+        "h": 10.8,
+        "note": "Notice de sécurité, § 2.2 : 33 personnes en salle et 16 de personnel, soit 49.",
+        "quote": "33+16 = 49 pers."
+      }
+    ]
+  },
+  {
+    "id": "E-02",
+    "rule": "coordination-1",
+    "ev": "",
+    "o": "coordination",
+    "g": 4,
+    "title": "La cuisine est ouverte sur le plan de sécurité, fermée dans la notice",
+    "ref": "Arrêté du 25 juin 1980, art. GC 9",
+    "required": "Une grande cuisine fermée est isolée par des parois et une porte coupe-feu. Une cuisine ouverte sur la salle en est séparée par un écran d'au moins 0,50 m sous plafond. Les deux régimes ne se combinent pas.",
+    "found": "La notice décrit une cuisine fermée : cloison CF 1H, porte PF ½H avec ferme-porte, plancher haut CF 1h. Le plan de sécurité RDC porte la mention « Cuisine ouverte » et un écran de cantonnement côté poké bar, sans coupe qui cote la retombée de 0,50 m.",
+    "consequence": "Tant que la cuisine n'est pas tranchée, l'architecte, le cuisiniste et le BET ventilation ne peuvent pas dimensionner l'isolement ni l'extraction : le dossier de sécurité ne peut pas être instruit.",
+    "todo": "",
+    "who": [
+      "Architecte",
+      "Cuisiniste",
+      "BET fluides"
+    ],
+    "docs": [
+      {
+        "k": "erp-securite-rdc",
+        "x": 22.5,
+        "y": 14,
+        "w": 6,
+        "h": 20,
+        "note": "Plan de sécurité RDC : « Cuisine ouverte » et écran de cantonnement côté poké bar.",
+        "quote": "Ecran de cantonnement en placo 1h"
+      },
+      {
+        "k": "erp-notice-3",
+        "x": 6.5,
+        "y": 20,
+        "w": 46,
+        "h": 6.8,
+        "note": "Notice de sécurité, § 3.7 : cuisine fermée, cloison CF 1H, porte PF ½H, plancher haut CF 1h.",
+        "quote": "Cuisine fermée"
+      },
+      {
+        "k": "erp-notice-6",
+        "x": 6.5,
+        "y": 36.8,
+        "w": 88,
+        "h": 5,
+        "note": "Notice de sécurité, § 11.2 : la cuisine fermée est isolée de la salle par une cloison CF 1H et une porte PF ½H en va-et-vient.",
+        "quote": "une cloison CF 1H et une porte PF ½H en va-et-vient avec ferme-porte"
+      }
+    ]
+  },
+  {
+    "id": "E-03",
+    "rule": "coordination-1",
+    "ev": "",
+    "o": "coordination",
+    "g": 3,
+    "title": "La porte de la cuisine vers la salle n'est pas repérée coupe-feu",
+    "ref": "Arrêté du 25 juin 1980, art. GC 9 § 1",
+    "required": "La porte entre une cuisine fermée et la salle est pare-flammes ½ heure (E 30), avec ferme-porte.",
+    "found": "Sur le plan de sécurité RDC, la porte de l'enveloppe coupe-feu vers la salle n'est repérée ni PF ½H ni avec ferme-porte, alors que la notice l'annonce.",
+    "consequence": "Une porte qui n'est pas repérée n'est ni chiffrée ni posée comme porte coupe-feu : l'isolement de la cuisine serait incomplet à la réception.",
+    "todo": "",
+    "who": [
+      "Architecte",
+      "Menuisier"
+    ],
+    "docs": [
+      {
+        "k": "erp-securite-rdc",
+        "x": 40,
+        "y": 42,
+        "w": 6.5,
+        "h": 8.5,
+        "note": "Plan de sécurité RDC : la porte vers la salle n'est repérée ni PF ½H ni avec ferme-porte."
+      }
+    ]
+  },
+  {
+    "id": "E-04",
+    "rule": "programme-2",
+    "ev": "",
+    "o": "programme",
+    "g": 4,
+    "title": "La mezzanine technique refusée par le bailleur est toujours dessinée",
+    "ref": "Échanges avec le bailleur des 3 et 5 août 2026",
+    "required": "Le bailleur interdit toute mezzanine dans le centre, même légère, technique et fermée au public. L'architecte a confirmé le 4 septembre 2026 qu'il y renonçait.",
+    "found": "La mezzanine R+1 reste dessinée sur le plan d'aménagement R+1 et sur le plan de sécurité R+1, et la notice de sécurité la décrit. Elle porte le local d'extraction de la hotte (15,19 m²) et le local du groupe froid (9,83 m²).",
+    "consequence": "Sans mezzanine, l'extraction de la cuisine et le groupe froid n'ont plus d'emplacement : le bailleur ne peut pas viser les travaux tant qu'ils ne sont pas réimplantés.",
+    "todo": "",
+    "who": [
+      "Architecte",
+      "BET fluides",
+      "Cuisiniste"
+    ],
+    "docs": [
+      {
+        "k": "erp-amenagement-r1",
+        "x": 33,
+        "y": 13,
+        "w": 23.5,
+        "h": 34.5,
+        "note": "Plan d'aménagement R+1 : local d'extraction de la hotte (15,19 m²) et local du groupe froid (9,83 m²) en mezzanine.",
+        "quote": "Local Extraction Hotte"
+      },
+      {
+        "k": "erp-securite-r1",
+        "x": 23,
+        "y": 11,
+        "w": 31,
+        "h": 36.5,
+        "note": "Plan de sécurité R+1 : les deux locaux techniques de la mezzanine."
+      },
+      {
+        "k": "erp-notice-2",
+        "x": 6.5,
+        "y": 4.5,
+        "w": 86,
+        "h": 4,
+        "note": "Notice de sécurité : les locaux techniques sont « regroupés sur une mezzanine dédiée en R+1 ».",
+        "quote": "regroupés sur une mezzanine dédiée en R+1"
+      }
+    ]
+  },
+  {
+    "id": "E-05",
+    "rule": "reglementaire-1",
+    "ev": "",
+    "o": "reglementaire",
+    "g": 3,
+    "title": "Le passage entre les tables descend à 0,56 m chaises occupées",
+    "ref": "Arrêté du 25 juin 1980, art. N 7",
+    "required": "Les circulations secondaires d'une salle de restaurant mesurent au moins 0,60 m, prises sièges occupés.",
+    "found": "Sur le plan d'aménagement RDC (1:50), le passage entre la rangée centrale et les tables sur banquette mesure 0,73 m chaises rentrées, mais seulement 0,56 m avec la chaise tirée à 0,45 m de sa table.",
+    "consequence": "Sans 0,60 m libres, la commission de sécurité peut demander de retirer des places : l'aménagement de la salle est à reprendre.",
+    "todo": "",
+    "who": [
+      "Architecte",
+      "Exploitant"
+    ],
+    "docs": [
+      {
+        "k": "erp-amenagement-rdc",
+        "x": 30,
+        "y": 62.5,
+        "w": 7.5,
+        "h": 8,
+        "note": "Passage de 0,56 m avec la chaise tirée, pour 0,60 m exigés."
+      },
+      {
+        "k": "erp-amenagement-rdc",
+        "x": 41.5,
+        "y": 62.5,
+        "w": 7.5,
+        "h": 8,
+        "note": "Passage de 0,73 m chaise rentrée, avant de compter les sièges occupés."
+      }
+    ]
+  },
+  {
+    "id": "E-06",
+    "rule": "reglementaire-0",
+    "ev": "",
+    "o": "coordination",
+    "g": 3,
+    "title": "L'image d'aménagement montre un plafond en bois que la notice ne classe pas",
+    "ref": "Arrêté du 25 juin 1980, art. AM 1 ; notice de sécurité, § 4",
+    "required": "Les matériaux montrés sur les pièces graphiques sont ceux que la notice de sécurité décrit et classe.",
+    "found": "L'image d'aménagement montre un plafond à lames de bois au-dessus de la salle et un habillage bois au-dessus du comptoir. Le tableau de la notice ne cite le bois que pour le bardage des vestiaires (D-s2,d0, « à certifier ») et ne dit rien des plafonds de la salle.",
+    "consequence": "Si le bois est posé au plafond de la salle, il doit être classé ou traité : une entreprise qui chiffre d'après la notice ne prévoira ni le traitement ni les procès-verbaux.",
+    "todo": "",
+    "who": [
+      "Architecte",
+      "Agenceur",
+      "Bureau de contrôle"
+    ],
+    "docs": [
+      {
+        "k": "erp-image-amenagement",
+        "x": 52,
+        "y": 9,
+        "w": 46.5,
+        "h": 19,
+        "note": "Image d'aménagement : plafond à lames de bois au-dessus de la salle."
+      },
+      {
+        "k": "erp-notice-4",
+        "x": 7.5,
+        "y": 33.8,
+        "w": 86.5,
+        "h": 2.6,
+        "note": "Notice de sécurité, § 4 : le bois n'est cité que pour le bardage des vestiaires.",
+        "quote": "Bardage bois — vestiaires"
+      }
+    ]
+  },
+  {
+    "id": "E-07",
+    "rule": "programme-1",
+    "ev": "",
+    "o": "programme",
+    "g": 3,
+    "title": "L'enseigne est un logo d'un seul tenant, pas des lettres découpées",
+    "ref": "Charte vitrine du centre, p. 3 et 24",
+    "required": "L'enseigne est en lettres découpées, collées sur le vitrage ou suspendues au plafond.",
+    "found": "Sur l'image de façade, le logo est un élément d'un seul tenant : lettres réunies par un contour découpé à la forme, placé en tête de l'ouverture. La façade est ouverte, sans vitrage, et aucune pièce ne montre de lettres suspendues.",
+    "consequence": "Le bailleur peut refuser l'enseigne : sa fabrication est à reprendre avant la pose, avec un nouveau visa.",
+    "todo": "",
+    "who": [
+      "Architecte",
+      "Fabricant de l'enseigne"
+    ],
+    "docs": [
+      {
+        "k": "erp-image-facade",
+        "x": 47,
+        "y": 32.5,
+        "w": 13.5,
+        "h": 7.5,
+        "note": "Image de façade : logo d'un seul tenant en tête de l'ouverture, sur une façade sans vitrage."
+      }
+    ]
+  },
+  {
+    "id": "E-08",
+    "rule": "reglementaire-0",
+    "ev": "",
+    "o": "reglementaire",
+    "g": 1,
+    "title": "Les plafonds de la salle n'ont ni matériau ni classement au feu",
+    "ref": "Arrêté du 25 juin 1980, art. AM 1 et suivants",
+    "required": "Dans un local recevant du public, les parois finies, plafonds compris, ont une réaction au feu minimale, et la notice de sécurité précise les matériaux prévus.",
+    "found": "Le tableau des aménagements intérieurs de la notice de sécurité (§ 4) n'a aucune ligne pour les plafonds de la salle de restauration : ni matériau, ni classement.",
+    "consequence": "Sans plafond classé dans la notice, le bureau de contrôle ne peut pas se prononcer sur la salle, et la commission de sécurité le relèvera.",
+    "todo": "",
+    "who": [
+      "Architecte",
+      "Bureau de contrôle"
+    ],
+    "docs": [
+      {
+        "k": "erp-notice-4",
+        "x": 7.5,
+        "y": 27,
+        "w": 86.5,
+        "h": 16.2,
+        "note": "Notice de sécurité, § 4 : aucune ligne pour les plafonds de la salle."
+      }
+    ]
+  },
+  {
+    "id": "E-09",
+    "rule": "coordination-0",
+    "ev": "",
+    "o": "coordination",
+    "g": 1,
+    "title": "Les déclencheurs manuels de la notice ne figurent sur aucun plan",
+    "ref": "Notice de sécurité, § 12.2 et § 12.5 ; plans de sécurité RDC et R+1",
+    "required": "Les pièces écrites et les plans du dossier d'autorisation de travaux déclarent les mêmes équipements de sécurité.",
+    "found": "La notice place des déclencheurs manuels à la sortie de secours et en façade côté comptoir, et demande de les reporter sur le plan d'évacuation. Les plans de sécurité RDC et R+1 n'en montrent aucun, et leur légende n'a pas de symbole pour eux.",
+    "consequence": "L'électricien chiffre d'après les plans : sans déclencheurs dessinés, ils manqueront à son devis et à la réception.",
+    "todo": "",
+    "who": [
+      "Architecte",
+      "BET électricité"
+    ],
+    "docs": [
+      {
+        "k": "erp-notice-7",
+        "x": 10,
+        "y": 21.7,
+        "w": 82,
+        "h": 3.1,
+        "note": "Notice de sécurité, § 12.2 : déclencheurs manuels à la sortie de secours et en façade côté comptoir.",
+        "quote": "Déclencheurs manuels (DM) positionnés à la sortie de secours et en façade côté comptoir"
+      },
+      {
+        "k": "erp-notice-7",
+        "x": 10,
+        "y": 75.3,
+        "w": 82,
+        "h": 3,
+        "note": "Notice de sécurité, § 12.5 : les déclencheurs manuels sont à reporter sur le plan d'évacuation."
+      },
+      {
+        "k": "erp-securite-rdc",
+        "x": 75.5,
+        "y": 52,
+        "w": 20,
+        "h": 29,
+        "note": "Plan de sécurité RDC : aucun déclencheur manuel dessiné, aucun symbole dans la légende."
+      },
+      {
+        "k": "erp-securite-r1",
+        "x": 75,
+        "y": 45,
+        "w": 21,
+        "h": 35.5,
+        "note": "Plan de sécurité R+1 : même légende, sans déclencheur manuel."
+      }
+    ]
+  },
+  {
+    "id": "E-10",
+    "rule": "programme-0",
+    "ev": "",
+    "o": "programme",
+    "g": 1,
+    "title": "La lettre d'engagement, le plan de surface de vente et le tableau des surfaces manquent",
+    "ref": "Liste des pièces à fournir du centre, pièces C12 à C14",
+    "required": "Le dossier remis au bailleur comprend la lettre d'engagement du preneur sur la conformité et la solidité des ouvrages, un plan de surface de vente et un tableau des surfaces vente, réserve et locaux sociaux.",
+    "found": "Aucune de ces trois pièces ne figure au dossier. Le plan d'aménagement RDC ne donne que des surfaces par local (salle 66,81 m², comptoir 20,91 m², cuisine 11,57 m²…) et les notices une surface totale de 125 m².",
+    "consequence": "Le bailleur ne vise pas un dossier incomplet : le démarrage des travaux attend ces trois pièces.",
+    "todo": "",
+    "who": [
+      "Exploitant",
+      "Architecte"
+    ],
+    "docs": [
+      {
+        "k": "erp-amenagement-rdc",
+        "x": 26,
+        "y": 56.5,
+        "w": 12,
+        "h": 5,
+        "note": "Plan d'aménagement RDC : des surfaces par local, sans plan de surface de vente ni tableau des surfaces."
+      }
+    ]
+  }
+]

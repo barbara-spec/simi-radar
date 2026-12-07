@@ -1,0 +1,31 @@
+[
+  {
+    "id": "type-n",
+    "name": "Restauration (type N) · Arrêté du 25 juin 1980",
+    "ref": "Dispositions particulières · art. N 2 à N 16",
+    "prefixes": ["Arrêté du 25 juin 1980, art. N "]
+  },
+  {
+    "id": "incendie",
+    "name": "Sécurité incendie ERP · Arrêté du 25 juin 1980",
+    "ref": "Dispositions générales · art. AM, CO, DF, EC et GC",
+    "prefixes": ["Arrêté du 25 juin 1980"]
+  },
+  {
+    "id": "dossier",
+    "name": "Dossier d'autorisation de travaux",
+    "ref": "Notice de sécurité et plans du dossier AT",
+    "prefixes": ["Notice de sécurité"]
+  },
+  {
+    "id": "centre",
+    "name": "Cahier des charges du centre commercial",
+    "ref": "Charte vitrine, cahier des charges, liste des pièces",
+    "prefixes": [
+      "Cahier des charges",
+      "Charte vitrine",
+      "Liste des pièces",
+      "Échanges avec le bailleur"
+    ]
+  }
+]

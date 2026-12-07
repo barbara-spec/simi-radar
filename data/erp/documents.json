@@ -1,0 +1,46 @@
+{
+  "erp-notice-2": {
+    "name": "Notice de sécurité",
+    "page": "Page 2"
+  },
+  "erp-notice-3": {
+    "name": "Notice de sécurité",
+    "page": "Page 3"
+  },
+  "erp-notice-4": {
+    "name": "Notice de sécurité",
+    "page": "Page 4"
+  },
+  "erp-notice-6": {
+    "name": "Notice de sécurité",
+    "page": "Page 6"
+  },
+  "erp-notice-7": {
+    "name": "Notice de sécurité",
+    "page": "Page 7"
+  },
+  "erp-amenagement-rdc": {
+    "name": "Plan d'aménagement RDC",
+    "page": "Page 1"
+  },
+  "erp-amenagement-r1": {
+    "name": "Plan d'aménagement R+1",
+    "page": "Page 1"
+  },
+  "erp-securite-rdc": {
+    "name": "Plan de sécurité RDC",
+    "page": "Page 1"
+  },
+  "erp-securite-r1": {
+    "name": "Plan de sécurité R+1",
+    "page": "Page 1"
+  },
+  "erp-image-facade": {
+    "name": "Image de façade",
+    "page": "Page 1"
+  },
+  "erp-image-amenagement": {
+    "name": "Image d'aménagement",
+    "page": "Page 1"
+  }
+}

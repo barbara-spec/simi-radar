@@ -1,0 +1,367 @@
+[
+  {
+    "id": "I-01",
+    "rule": "reglementaire-0",
+    "ev": "",
+    "o": "reglementaire",
+    "g": 1,
+    "title": "La colonne sèche n'apparaît pas dans les escaliers des étages",
+    "ref": "Arrêté du 31 janvier 1986, art. 98",
+    "required": "Les bâtiments de 3ᵉ famille B comportent une colonne sèche de 65 mm par escalier, avec une prise de 40 mm à chaque niveau.",
+    "found": "Le repère CS de la colonne sèche figure sur le plan du rez-de-chaussée, mais pas dans les cages d'escalier des plans R+1 à R+4.",
+    "consequence": "Sans colonne sèche dessinée à chaque niveau, le lot plomberie ne la chiffrera pas sur toute la hauteur, et le contrôleur technique la relèvera.",
+    "todo": "",
+    "who": [
+      "Architecte",
+      "BET fluides"
+    ],
+    "docs": [
+      {
+        "k": "sy-r1",
+        "x": 21.5,
+        "y": 14.5,
+        "w": 6,
+        "h": 8,
+        "note": "Plan R+1, cage d'escalier du bâtiment F : aucun repère CS."
+      }
+    ]
+  },
+  {
+    "id": "I-02",
+    "rule": "reglementaire-1",
+    "ev": "",
+    "o": "reglementaire",
+    "g": 3,
+    "title": "Bâtiment E : la ventilation haute est trop près du moteur VMC et de l'exutoire",
+    "ref": "DTU 43.1, § 5.4.1 (fig. 1)",
+    "required": "Entre deux ouvrages émergents voisins en toiture, la distance minimale dépend de leur dimension en vis-à-vis : 0,25 m, 0,50 m ou 1,00 m (DTU 43.1, figure 1).",
+    "found": "Mesuré sur le plan de toiture au 1:100 : la ventilation haute du parking est à 0,14 m du moteur VMC et à 0,65 m de l'exutoire d'escalier, pour 1,00 m exigé. L'exutoire est à 0,32 m de l'émergence voisine, pour 0,50 m exigé.",
+    "consequence": "Trop serrées, les émergences ne laissent pas la place de réaliser les relevés d'étanchéité : risque d'infiltration, et réserves de l'étancheur à la réception.",
+    "todo": "",
+    "who": [
+      "Architecte",
+      "BET fluides"
+    ],
+    "docs": [
+      {
+        "k": "sy-toit",
+        "x": 37.5,
+        "y": 74,
+        "w": 7,
+        "h": 8,
+        "note": "Toiture du bâtiment E : ventilation haute, moteur VMC et exutoire de désenfumage côte à côte."
+      }
+    ]
+  },
+  {
+    "id": "I-03",
+    "rule": "reglementaire-1",
+    "ev": "",
+    "o": "reglementaire",
+    "g": 3,
+    "title": "Bâtiment F : la ventilation haute est posée contre l'acrotère",
+    "ref": "DTU 43.1, § 5.4.1 (fig. 1)",
+    "required": "Entre deux ouvrages émergents voisins en toiture, la distance minimale dépend de leur dimension en vis-à-vis : 0,25 m, 0,50 m ou 1,00 m (DTU 43.1, figure 1).",
+    "found": "La ventilation haute est à 0,10 m de l'émergence des eaux pluviales (0,50 m exigé), à cheval sur l'acrotère. Le moteur VMC est à 0,61 m de l'édicule et à 0,79 m de l'exutoire (1,00 m exigé).",
+    "consequence": "Trop serrées, les émergences ne laissent pas la place de réaliser les relevés d'étanchéité : risque d'infiltration, et réserves de l'étancheur à la réception.",
+    "todo": "",
+    "who": [
+      "Architecte",
+      "BET fluides"
+    ],
+    "docs": [
+      {
+        "k": "sy-toit",
+        "x": 19.5,
+        "y": 16,
+        "w": 8.5,
+        "h": 10,
+        "note": "Toiture du bâtiment F : ventilation haute implantée contre l'acrotère."
+      }
+    ]
+  },
+  {
+    "id": "I-04",
+    "rule": "reglementaire-1",
+    "ev": "",
+    "o": "reglementaire",
+    "g": 2,
+    "title": "Bâtiment D : la ventilation haute de la circulation n'est pas dessinée",
+    "ref": "DTU 43.1, § 5.4.1 (fig. 1)",
+    "required": "Entre deux ouvrages émergents voisins en toiture, la distance minimale dépend de leur dimension en vis-à-vis : 0,25 m, 0,50 m ou 1,00 m (DTU 43.1, figure 1).",
+    "found": "La ventilation haute de la circulation n'apparaît ni sur le plan de toiture ni sur les coupes : les distances avec les autres émergences ne peuvent pas être vérifiées.",
+    "consequence": "Tant qu'elle n'est pas dessinée, personne ne peut dire si elle trouve sa place en toiture, ni la chiffrer.",
+    "todo": "",
+    "who": [
+      "Architecte",
+      "BET fluides"
+    ],
+    "docs": [
+      {
+        "k": "sy-toit",
+        "x": 22,
+        "y": 75,
+        "w": 6,
+        "h": 9,
+        "note": "Toiture du bâtiment D : pas de ventilation haute pour la circulation."
+      }
+    ]
+  },
+  {
+    "id": "I-05",
+    "rule": "reglementaire-2",
+    "ev": "",
+    "o": "reglementaire",
+    "g": 4,
+    "title": "L'acrotère du bâtiment F dépasse la hauteur autorisée par le PLU",
+    "ref": "PLU zone 1AUA-a, art. 3.2.2",
+    "required": "Les hauteurs du DCE doivent reprendre celles du permis. En zone 1AUA-a, le PLU fixe une cote maximale de 141,06 m NGF, acrotère compris, sans dépassement admis.",
+    "found": "La coupe longitudinale du bâtiment F au DCE place l'acrotère à +142,18 NGF : 1,10 m de plus que le permis (+141,08 NGF), et 1,12 m au-dessus de la cote maximale du PLU.",
+    "consequence": "Tel que dessiné au DCE, le bâtiment F n'est ni conforme au permis ni autorisable au regard du PLU. Reprendre son altimétrie touche la structure, la toiture et les façades.",
+    "todo": "",
+    "who": [
+      "Architecte",
+      "BET structure"
+    ],
+    "docs": [
+      {
+        "k": "sy-coupe",
+        "x": 4,
+        "y": 10.5,
+        "w": 30,
+        "h": 5.5,
+        "note": "Coupe longitudinale du bâtiment F : acrotère à +142,18 NGF."
+      },
+      {
+        "k": "sy-plu",
+        "x": 11,
+        "y": 63.5,
+        "w": 77,
+        "h": 4.5,
+        "note": "PLU, zone 1AUA-a (îlot des bâtiments D, E et F) : cote maximale de 141,06 m NGF, acrotère compris.",
+        "quote": "1AUA-a · ZAC Charles Petit (îlot des bâtiments D, E et F) · 141,06 m NGF · R+4"
+      }
+    ]
+  },
+  {
+    "id": "I-06",
+    "rule": "coordination-0",
+    "ev": "",
+    "o": "coordination",
+    "g": 1,
+    "title": "Garde-corps en verre au CCTP, en acier sur les façades",
+    "ref": "NF P01-012 · CCTP Lot 14 et façades",
+    "required": "Les garde-corps doivent être identiques entre le CCTP du lot serrurerie, les façades et les détails : hauteur, matériaux et remplissage.",
+    "found": "Le CCTP Lot 14 (§ 3.5.1) décrit des garde-corps entièrement vitrés, en verre feuilleté trempé sur un profilé de pied en aluminium. Les façades les dessinent en acier thermolaqué, plein à plus de 60 %.",
+    "consequence": "Les entreprises chiffreront le CCTP : si le verre reste au marché, les façades ne seront plus celles du permis, et revenir en arrière en chantier coûtera un avenant.",
+    "todo": "",
+    "who": [
+      "Architecte",
+      "Économiste"
+    ],
+    "docs": [
+      {
+        "k": "sy-gc",
+        "x": 8,
+        "y": 72,
+        "w": 84,
+        "h": 8.5,
+        "note": "CCTP Lot 14, § 3.5.1 : garde-corps entièrement vitrés.",
+        "quote": "Garde-corps entièrement vitrés, de type autoportant sans montants apparents"
+      },
+      {
+        "k": "sy-pc5",
+        "x": 8,
+        "y": 80.5,
+        "w": 27,
+        "h": 4,
+        "note": "PC5, légende des façades : garde-corps en acier thermolaqué.",
+        "quote": "Garde-corps en acier thermolaqué plein > 60 %"
+      }
+    ]
+  },
+  {
+    "id": "I-07",
+    "rule": "coordination-1",
+    "ev": "",
+    "o": "coordination",
+    "g": 3,
+    "title": "Allées piétonnes : béton désactivé sur le plan, granit au CCTP",
+    "ref": "PC, CCTP Lot 21 et plan de revêtements",
+    "required": "La nature et la perméabilité des revêtements extérieurs déclarées au permis doivent se retrouver dans le CCTP VRD et sur le plan de revêtements.",
+    "found": "Le plan de revêtements prévoit du béton désactivé pour les allées piétonnes. Le CCTP Lot 21 (art. II-2.12) décrit des dalles de granit gris flammé posées sur lit de sable, en pleine terre.",
+    "consequence": "Les deux revêtements n'ont ni le même coût ni la même perméabilité, alors que la surface de pleine terre et la gestion des eaux pluviales du permis en dépendent.",
+    "todo": "",
+    "who": [
+      "Paysagiste",
+      "BET VRD"
+    ],
+    "docs": [
+      {
+        "k": "sy-vrd",
+        "x": 6,
+        "y": 51.5,
+        "w": 88,
+        "h": 10.5,
+        "note": "CCTP Lot 21, art. II-2.12 : allées en dalles de granit en pleine terre.",
+        "quote": "0,05 m de dalles granit gris flammé 40x20 sur lit de sable"
+      },
+      {
+        "k": "sy-rev",
+        "x": 66.5,
+        "y": 36,
+        "w": 14,
+        "h": 3,
+        "note": "Plan de revêtements, légende : béton désactivé pour les allées.",
+        "quote": "Béton désactivé"
+      }
+    ]
+  },
+  {
+    "id": "I-08",
+    "rule": "coordination-2",
+    "ev": "",
+    "o": "coordination",
+    "g": 4,
+    "title": "Le niveau du sous-sol diffère de 1,06 m entre le plan et la note structure",
+    "ref": "Plans, coupes et note d'hypothèses structure",
+    "required": "Les cotes de niveau doivent être les mêmes sur les plans, les coupes, le CCTP et les notes des bureaux d'études.",
+    "found": "Le plan R-1 de l'architecte place le sous-sol à +123,51 NGF. La note d'hypothèses générales du BET structure (lots 01-02-03) retient 122,45 NGF, soit 1,06 m plus bas.",
+    "consequence": "Le niveau du sous-sol fixe les terrassements, les fondations, la rampe du parking et les réseaux : avec un mètre d'écart, le gros œuvre chiffrera un autre ouvrage que celui qui sera construit.",
+    "todo": "",
+    "who": [
+      "Architecte",
+      "BET structure"
+    ],
+    "docs": [
+      {
+        "k": "sy-rm1",
+        "x": 10,
+        "y": 35,
+        "w": 12,
+        "h": 8,
+        "note": "Plan R-1 : sous-sol à +123,51 NGF."
+      },
+      {
+        "k": "sy-hyp",
+        "x": 30,
+        "y": 75.5,
+        "w": 41,
+        "h": 4,
+        "note": "Note d'hypothèses structure, § 14.2 : sous-sol à 122,45 NGF.",
+        "quote": "R-1 : 122,45 NGF"
+      }
+    ]
+  },
+  {
+    "id": "I-09",
+    "rule": "programme-0",
+    "ev": "",
+    "o": "programme",
+    "g": 1,
+    "title": "Pièces humides : peinture au tableau de finition, vinyle dans la notice",
+    "ref": "Tableau de finition et notice descriptive",
+    "required": "Les revêtements muraux du tableau de finition doivent correspondre à ceux de la notice descriptive remise aux acquéreurs.",
+    "found": "Le tableau de finition prévoit dans les salles de bains et salles d'eau une peinture acrylique mate (code M51). La notice remise aux acquéreurs promet un revêtement mural vinylique hydrofuge.",
+    "consequence": "La notice est une pièce contractuelle de la vente : livrer de la peinture là où elle promet un vinyle expose à des réclamations à la livraison.",
+    "todo": "",
+    "who": [
+      "Architecte",
+      "Maître d'ouvrage"
+    ],
+    "docs": [
+      {
+        "k": "sy-fin",
+        "x": 51,
+        "y": 19.5,
+        "w": 14,
+        "h": 2.5,
+        "note": "Tableau de finition, salles de bains : peinture acrylique mate (M51).",
+        "quote": "M51 · Peinture acrylique, mate – finition A"
+      },
+      {
+        "k": "sy-not14",
+        "x": 20,
+        "y": 11,
+        "w": 72,
+        "h": 4.5,
+        "note": "Notice descriptive, pièces humides : revêtement mural vinylique.",
+        "quote": "revêtement mural vinylique hydrofuge, finition lisse"
+      }
+    ]
+  },
+  {
+    "id": "I-10",
+    "rule": "programme-1",
+    "ev": "",
+    "o": "programme",
+    "g": 3,
+    "title": "Fenêtres en aluminium dans la notice, en bois au CCTP",
+    "ref": "CCTP Lot 10, nomenclature et notice",
+    "required": "Chaque menuiserie doit avoir les mêmes matériaux, dimensions et performances dans le CCTP, le tableau de menuiseries et la notice.",
+    "found": "La notice remise aux acquéreurs prévoit des fenêtres en aluminium laqué. Le CCTP Lot 10 décrit des menuiseries en bois exotique lamellé-collé, et la nomenclature indique « bois ou bois alu ».",
+    "consequence": "Le label biosourcé visé compte sur des fenêtres en bois : en aluminium, il ne serait plus atteint. Et la notice engage le maître d'ouvrage auprès des acquéreurs.",
+    "todo": "",
+    "who": [
+      "Maître d'ouvrage",
+      "Architecte"
+    ],
+    "docs": [
+      {
+        "k": "sy-men",
+        "x": 8,
+        "y": 29.5,
+        "w": 84,
+        "h": 3.8,
+        "note": "CCTP Lot 10, § 3.2.3 : menuiseries en bois exotique lamellé-collé.",
+        "quote": "Ces menuiseries sont réalisées en bois exotique (…) lamellé-collé abouté"
+      },
+      {
+        "k": "sy-not11",
+        "x": 20,
+        "y": 24,
+        "w": 72,
+        "h": 3.5,
+        "note": "Notice descriptive, § 2.4.1 : fenêtres en aluminium laqué.",
+        "quote": "Fenêtres et portes-fenêtres métalliques en aluminium laqué"
+      }
+    ]
+  },
+  {
+    "id": "I-11",
+    "rule": "programme-2",
+    "ev": "",
+    "o": "programme",
+    "g": 4,
+    "title": "Local vélos : bac acier au permis, aluminium à joints debout au CCTP",
+    "ref": "Notice PC4, façades PC5.7 et CCTP Lot 07",
+    "required": "Le matériau, la pente et le coloris de la couverture décrits au permis doivent être ceux du CCTP couverture.",
+    "found": "Le permis (façades PC5.7) prévoit pour le local vélos une toiture en bac acier nervuré, teinte champagne. Le CCTP Lot 07 (§ 3.7.4) décrit une couverture en aluminium prélaqué à joints debout, type Falzonal.",
+    "consequence": "Le CCTP ne respecte pas l'aspect autorisé par le permis. Refaire la toiture après coup pour revenir au permis coûterait cher : il faut corriger le CCTP avant la consultation.",
+    "todo": "",
+    "who": [
+      "Architecte",
+      "Maître d'ouvrage"
+    ],
+    "docs": [
+      {
+        "k": "sy-cou",
+        "x": 8,
+        "y": 53.5,
+        "w": 84,
+        "h": 13,
+        "note": "CCTP Lot 07, § 3.7.4 : couverture en aluminium prélaqué à joints debout.",
+        "quote": "feuilles d'aluminium prélaqué posé à joints debout"
+      },
+      {
+        "k": "sy-velo",
+        "x": 28,
+        "y": 26.5,
+        "w": 10,
+        "h": 4.5,
+        "note": "PC5.7, façades du local vélos : toiture en bac acier nervuré.",
+        "quote": "Toiture Bac acier nervuré · Teinte champagne"
+      }
+    ]
+  }
+]

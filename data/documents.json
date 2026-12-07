@@ -1,0 +1,66 @@
+{
+  "sy-r1": {
+    "name": "020103 – Plan R+1",
+    "page": "Page 1"
+  },
+  "sy-toit": {
+    "name": "020107 – Plan de toiture",
+    "page": "Page 1"
+  },
+  "sy-coupe": {
+    "name": "020135 – Coupes bâtiments D, E et F",
+    "page": "Page 1"
+  },
+  "sy-plu": {
+    "name": "PLU – Règlement de la zone 1AUA",
+    "page": "Page 168"
+  },
+  "sy-gc": {
+    "name": "CCTP Lot 14 – Serrurerie",
+    "page": "Page 36"
+  },
+  "sy-pc5": {
+    "name": "PC5 – Façades",
+    "page": "Page 1"
+  },
+  "sy-vrd": {
+    "name": "CCTP Lot 21 – VRD",
+    "page": "Page 48"
+  },
+  "sy-rev": {
+    "name": "020504 – Plan de revêtements",
+    "page": "Page 1"
+  },
+  "sy-rm1": {
+    "name": "020101 – Plan R-1",
+    "page": "Page 1"
+  },
+  "sy-hyp": {
+    "name": "Note d'hypothèses générales – Structure",
+    "page": "Page 19"
+  },
+  "sy-fin": {
+    "name": "Tableau de finition",
+    "page": "Page 10"
+  },
+  "sy-not14": {
+    "name": "Notice descriptive acquéreurs",
+    "page": "Page 14"
+  },
+  "sy-not11": {
+    "name": "Notice descriptive acquéreurs",
+    "page": "Page 11"
+  },
+  "sy-men": {
+    "name": "CCTP Lot 10 – Menuiseries extérieures",
+    "page": "Page 45"
+  },
+  "sy-cou": {
+    "name": "CCTP Lot 07 – Couverture",
+    "page": "Page 15"
+  },
+  "sy-velo": {
+    "name": "PC5.7 – Façades du local vélos",
+    "page": "Page 1"
+  }
+}

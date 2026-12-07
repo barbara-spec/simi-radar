@@ -1,0 +1,116 @@
+[
+  {
+    "id": "effectif-salle",
+    "title": "L'effectif réel de la salle dépasse 50 personnes",
+    "findings": [
+      "E-01"
+    ],
+    "summary": "La notice déclare 49 personnes, juste sous le seuil de 50. Mais [le plan de sécurité dessine 36 places](E-01) au lieu de 33 : avec le personnel, l'effectif atteint 52 personnes.\n\nAu-delà de 50, les règles d'évacuation changent. Il faut choisir : revenir à 33 places sur le plan, ou redimensionner les dégagements pour 52 personnes, puis mettre la notice à jour.",
+    "people": [
+      "Architecte",
+      "Exploitant",
+      "Bureau de contrôle"
+    ]
+  },
+  {
+    "id": "cuisine-ouverte-fermee",
+    "title": "La cuisine n'est pas la même dans la notice et sur les plans",
+    "findings": [
+      "E-02",
+      "E-03"
+    ],
+    "summary": "La notice décrit une cuisine fermée, isolée de la salle par une cloison et une porte coupe-feu. [Le plan de sécurité la dessine ouverte](E-02), avec un simple écran côté poké bar. Et [la porte vers la salle](E-03) n'y est pas repérée coupe-feu.\n\nC'est un choix à faire ensemble, architecte, cuisiniste et BET fluides : il fixe l'isolement, l'extraction et une partie du dossier de sécurité.",
+    "people": [
+      "Architecte",
+      "Cuisiniste",
+      "BET fluides",
+      "Bureau de contrôle"
+    ]
+  },
+  {
+    "id": "mezzanine-technique",
+    "title": "La mezzanine technique est toujours dans le dossier",
+    "findings": [
+      "E-04"
+    ],
+    "summary": "Le bailleur a refusé la mezzanine en août, et l'architecte a confirmé y renoncer le 4 septembre. Pourtant [elle reste dessinée et décrite](E-04), avec le local d'extraction de la hotte et le groupe froid.\n\nSans elle, ces deux équipements n'ont plus de place. Leur nouvel emplacement est à trouver avec le bailleur avant de mettre à jour les plans et la notice.",
+    "people": [
+      "Architecte",
+      "BET fluides",
+      "Cuisiniste"
+    ]
+  },
+  {
+    "id": "circulations-salle",
+    "title": "Le passage entre les tables est trop étroit chaises occupées",
+    "findings": [
+      "E-05"
+    ],
+    "summary": "Entre la rangée centrale et les tables sur banquette, [le passage mesure 0,56 m](E-05) quand les chaises sont tirées, pour 0,60 m exigés.\n\nDécaler la rangée centrale ou retirer quelques places suffit. C'est à faire en même temps que le choix de l'effectif de la salle.",
+    "people": [
+      "Architecte",
+      "Exploitant"
+    ]
+  },
+  {
+    "id": "bois-salle",
+    "title": "Le plafond en bois de la salle n'est pas dans la notice",
+    "findings": [
+      "E-06"
+    ],
+    "summary": "[L'image d'aménagement montre un plafond en lames de bois](E-06) au-dessus de la salle. La notice de sécurité, elle, ne cite le bois que dans les vestiaires.\n\nSi ce plafond est retenu, la notice doit le décrire avec son classement au feu, pour que l'agenceur le chiffre traité.",
+    "people": [
+      "Architecte",
+      "Agenceur",
+      "Bureau de contrôle"
+    ]
+  },
+  {
+    "id": "enseigne",
+    "title": "L'enseigne ne suit pas la charte vitrine du centre",
+    "findings": [
+      "E-07"
+    ],
+    "summary": "La charte du centre demande des lettres découpées, collées sur le vitrage ou suspendues au plafond. [L'enseigne prévue est un logo d'un seul tenant](E-07).\n\nMieux vaut la faire valider par le bailleur avant de lancer sa fabrication.",
+    "people": [
+      "Architecte",
+      "Fabricant de l'enseigne"
+    ]
+  },
+  {
+    "id": "plafonds-salle",
+    "title": "Les plafonds de la salle ne sont pas décrits dans la notice de sécurité",
+    "findings": [
+      "E-08"
+    ],
+    "summary": "Le tableau des matériaux de la notice ne dit rien [des plafonds de la salle](E-08) : ni matériau, ni classement au feu.\n\nUne ligne à ajouter dans la notice, avec le classement visé.",
+    "people": [
+      "Architecte",
+      "Bureau de contrôle"
+    ]
+  },
+  {
+    "id": "declencheurs-manuels",
+    "title": "Les déclencheurs manuels ne sont pas dessinés",
+    "findings": [
+      "E-09"
+    ],
+    "summary": "La notice annonce [des déclencheurs manuels](E-09) à la sortie de secours et côté comptoir, mais aucun plan de sécurité ne les montre.\n\nIl suffit de les dessiner et d'ajouter leur symbole à la légende.",
+    "people": [
+      "Architecte",
+      "BET électricité"
+    ]
+  },
+  {
+    "id": "pieces-surfaces",
+    "title": "Trois pièces demandées par le centre manquent au dossier",
+    "findings": [
+      "E-10"
+    ],
+    "summary": "Le centre demande [une lettre d'engagement, un plan de surface de vente et un tableau des surfaces](E-10). Aucune n'est encore au dossier.\n\nCe sont des pièces simples à produire, mais le bailleur en a besoin pour viser les travaux.",
+    "people": [
+      "Exploitant",
+      "Architecte"
+    ]
+  }
+]

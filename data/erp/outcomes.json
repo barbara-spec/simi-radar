@@ -1,0 +1,26 @@
+[
+  {
+    "id": "reglementaire",
+    "name": "Réglementaire",
+    "kind": "Règlement de sécurité ERP et bureau de contrôle",
+    "protects": "Votre projet respecte la réglementation",
+    "whyItMatters": "Une non-conformité au règlement de sécurité peut faire émettre un avis défavorable du bureau de contrôle ou de la commission de sécurité, et retarder l'ouverture.",
+    "rules": 14
+  },
+  {
+    "id": "coordination",
+    "name": "Coordination",
+    "kind": "Cohérence entre la notice et les plans",
+    "protects": "Toutes vos pièces disent la même chose",
+    "whyItMatters": "Quand la notice et les plans se contredisent, chaque entreprise chiffre sa propre version et la commission de sécurité ne sait pas laquelle instruire.",
+    "rules": 2
+  },
+  {
+    "id": "programme",
+    "name": "Cahier des charges / Programme",
+    "kind": "Cahier des charges du centre commercial",
+    "protects": "Votre projet respecte le cahier des charges du centre",
+    "whyItMatters": "Le bailleur vise les travaux selon son cahier des charges : un écart retarde son visa et le démarrage du chantier.",
+    "rules": 8
+  }
+]

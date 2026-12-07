@@ -1,0 +1,236 @@
+/* Fonts first: remote @imports must precede every other rule (Satoshi, Switzer from @repo/ui). */
+@import url("https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap");
+@import url("https://api.fontshare.com/v2/css?f[]=switzer@500,600,700&display=swap");
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "@repo/ui/index.css";
+
+/* Tailwind scans the app automatically; add the local @repo/ui copy and
+   skip the compiled reference build. */
+@source "../vendor/repo-ui";
+@source not "../reference";
+
+/* Medium (500) is the app's default weight. */
+@layer base {
+  body {
+    font-weight: 500;
+  }
+}
+
+@layer utilities {
+  /* Soft `outline` button: light grey fill, no border, darker on hover. */
+  [data-variant="outline"][data-size] {
+    background-color: var(--inset);
+    color: var(--foreground-strong);
+    border-color: transparent;
+  }
+  [data-variant="outline"][data-size]:hover,
+  [data-variant="outline"][data-size][aria-expanded="true"] {
+    color: var(--foreground-strong);
+    background-color: #14262a17;
+  }
+  /* Toggled filters: light primary tint. */
+  [data-variant="outline"][data-size][data-active="true"],
+  [data-variant="outline"][data-size][data-active="true"]:hover {
+    background-color: var(--primary-tint);
+    color: var(--primary);
+    box-shadow: inset 0 0 0 1px var(--primary-border);
+  }
+
+  /* Fields: softly filled, no border; white with a primary ring on focus. */
+  [data-slot="input-group"],
+  [data-slot="select-trigger"],
+  input[data-slot="input"],
+  textarea[data-slot="textarea"] {
+    background-color: var(--inset);
+    border-color: transparent;
+  }
+  [data-slot="select-trigger"]:hover {
+    background-color: #14262a17;
+  }
+  [data-slot="input-group"]:focus-within,
+  input[data-slot="input"]:focus-visible,
+  textarea[data-slot="textarea"]:focus-visible {
+    border-color: var(--primary-border);
+    background-color: var(--card);
+  }
+  [data-slot="select-trigger"] > svg {
+    color: var(--muted-foreground);
+  }
+
+  /* Checkboxes: light rounded box, filled primary when checked. */
+  [data-slot="checkbox"] {
+    border-color: var(--border-strong);
+    background-color: var(--card);
+    border-radius: 4px;
+  }
+  [data-slot="checkbox"]:hover {
+    border-color: var(--foreground-subtle);
+  }
+  [data-slot="checkbox"][data-state="checked"],
+  [data-slot="checkbox"][data-state="indeterminate"] {
+    border-color: var(--primary);
+    background-color: var(--primary);
+    color: var(--primary-foreground);
+  }
+
+  /* Children enter one after the other. */
+  .cascade > * {
+    animation: enter-up var(--dur-slow) var(--ease-out) both;
+    animation-delay: calc(var(--i, 12) * 45ms);
+  }
+  .cascade > :nth-child(1) {
+    --i: 0;
+  }
+  .cascade > :nth-child(2) {
+    --i: 1;
+  }
+  .cascade > :nth-child(3) {
+    --i: 2;
+  }
+  .cascade > :nth-child(4) {
+    --i: 3;
+  }
+  .cascade > :nth-child(5) {
+    --i: 4;
+  }
+  .cascade > :nth-child(6) {
+    --i: 5;
+  }
+  .cascade > :nth-child(7) {
+    --i: 6;
+  }
+  .cascade > :nth-child(8) {
+    --i: 7;
+  }
+  .cascade > :nth-child(9) {
+    --i: 8;
+  }
+  .cascade > :nth-child(10) {
+    --i: 9;
+  }
+  .cascade > :nth-child(11) {
+    --i: 10;
+  }
+  .cascade > :nth-child(12) {
+    --i: 11;
+  }
+
+  /* Health rings draw themselves in. */
+  .ring-reveal svg {
+    -webkit-mask: conic-gradient(#000 var(--ring-reveal), transparent 0);
+    mask: conic-gradient(#000 var(--ring-reveal), transparent 0);
+    animation: var(--animate-ring-reveal);
+  }
+
+  /* Buttons press in slightly. */
+  [data-slot="button"],
+  [data-variant][data-size] {
+    transition-property: color, background-color, box-shadow, transform;
+  }
+  [data-slot="button"]:active:not(:disabled),
+  [data-variant][data-size]:active:not(:disabled) {
+    transform: scale(0.97);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .story *,
+  .story ::before {
+    transition-duration: 1ms !important;
+    animation-duration: 1ms !important;
+    animation-iteration-count: 1 !important;
+    animation-delay: 0s !important;
+  }
+}
+
+/* View transitions between pages. */
+::view-transition-old(root) {
+  animation: 0.16s ease-out both vt-out;
+}
+::view-transition-new(root) {
+  animation: 0.42s var(--ease-out) 60ms both vt-in;
+}
+::view-transition-group(*) {
+  animation-duration: 0.38s;
+  animation-timing-function: var(--ease-out);
+}
+::view-transition-old(navbar),
+::view-transition-new(navbar),
+::view-transition-old(project-head),
+::view-transition-new(project-head),
+::view-transition-old(project-tabs),
+::view-transition-new(project-tabs) {
+  animation-duration: 0.12s;
+}
+
+@keyframes vt-out {
+  to {
+    opacity: 0;
+  }
+}
+@keyframes vt-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+}
+
+@property --ring-reveal {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+  .cascade > *,
+  .ring-reveal svg,
+  .animate-grow-x {
+    animation: none !important;
+  }
+}
+
+/* Evaluation and issue statuses: Shared is purple, Fixed is blue (Open grey and Resolved green come from @repo/ui). */
+@theme {
+  --color-shared: #7c4dce;
+  --color-shared-bg: #f0eafb;
+  --color-fixed: #2f6fd6;
+  --color-fixed-bg: #e6effc;
+}
+
+/*
+ * Sticky chrome: the top bar (every app page) and the project tabs stay pinned while scrolling.
+ * Other sticky parts sit below them, and scrolling to an element (hash links, « ?rule= ») leaves room for them.
+ */
+:root {
+  --topbar-h: 3.3125rem;
+  --tabs-h: 2.5rem;
+  --sticky-top: calc(var(--topbar-h) + 1.5rem);
+  --project-sticky-top: calc(var(--topbar-h) + var(--tabs-h) + 1.5rem);
+}
+html {
+  scroll-padding-top: calc(var(--topbar-h) + var(--tabs-h));
+}
+
+/* A hash target taller than the screen lands with a little room above it (`useHashTarget`). */
+[data-hash] {
+  scroll-margin-top: 24px;
+}
+
+/* Landing from an inbox action (`useHashTarget`): the target gets a soft ring and tint once. */
+[data-flash] {
+  animation: hash-flash 1.8s ease-out;
+}
+@keyframes hash-flash {
+  0%,
+  45% {
+    box-shadow: 0 0 0 3px var(--color-primary-border);
+    background-color: var(--color-primary-tint);
+  }
+}
+

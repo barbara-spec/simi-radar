@@ -1,0 +1,13 @@
+{
+  "constructec": {
+    "name": "Constructec"
+  },
+  "adim": {
+    "name": "ADIM",
+    "branding": {
+      "logo": "/clients/adim-logo.png",
+      "primary": "#00458A",
+      "accent": "#E30613"
+    }
+  }
+}

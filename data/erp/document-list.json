@@ -1,0 +1,17 @@
+[
+  {"name": "Notice de sécurité", "state": "Analysed", "category": "Sécurité"},
+  {"name": "Plan d'aménagement RDC", "state": "Analysed", "category": "Plans"},
+  {"name": "Plan d'aménagement R+1", "state": "Analysed", "category": "Plans"},
+  {"name": "Plan de sécurité RDC", "state": "Analysed", "category": "Sécurité"},
+  {"name": "Plan de sécurité R+1", "state": "Analysed", "category": "Sécurité"},
+  {"name": "Image de façade", "state": "Analysed", "category": "Images"},
+  {"name": "Image d'aménagement", "state": "Analysed", "category": "Images"},
+  {"name": "Notice d'accessibilité", "state": "Analysed", "category": "Accessibilité"},
+  {"name": "Plan de situation", "state": "Analysed", "category": "Plans"},
+  {"name": "Plan existant RDC", "state": "Analysed", "category": "Plans"},
+  {"name": "Charte vitrine du centre", "state": "Analysed", "category": "Centre commercial"},
+  {"name": "Liste des pièces à fournir", "state": "Analysed", "category": "Centre commercial"},
+  {"name": "Échanges avec le bailleur", "state": "Analysed", "category": "Centre commercial"},
+  {"name": "Notice de sécurité (première version)", "state": "Excluded", "category": "Sécurité", "reason": "version périmée"},
+  {"name": "Plan d'aménagement RDC (copie)", "state": "Excluded", "category": "Plans", "reason": "doublon"}
+]

@@ -1,0 +1,7 @@
+node_modules
+dist
+reference
+*.tsbuildinfo
+PROMPTS-AFTER-24-NOV.md
+.env*
+.vercel

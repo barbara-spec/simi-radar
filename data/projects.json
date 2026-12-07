@@ -1,0 +1,20 @@
+[
+  {
+    "id": "residential",
+    "name": "Résidence Les Platanes",
+    "place": "Valmont-sur-Marne (77)",
+    "rollout": "Logements",
+    "state": "published",
+    "coords": [2.62, 48.85],
+    "client": "constructec"
+  },
+  {
+    "id": "erp",
+    "name": "Restaurant Les Tilleuls",
+    "place": "Bréval-sur-Marne (93)",
+    "rollout": "Établissements recevant du public",
+    "state": "published",
+    "coords": [2.55, 48.84],
+    "client": "constructec"
+  }
+]

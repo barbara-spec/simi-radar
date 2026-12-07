@@ -1,0 +1,227 @@
+{
+  "reglementaire": [
+    {
+      "t": "Réaction au feu des aménagements intérieurs (revêtements, mobilier)",
+      "d": "« Article AM 1 Généralités Paragraphe 1. Pour éviter, dans un local ou un dégagement accessible au public, le développement rapide d'un incendie qui pourrait compromettre l'évacuation, les parois intérieures finies (parois y compris leurs finitions), l'agencement, le gros mobilier et la décoration doivent répondre, du point de vue de leur réaction au feu, aux dispositions du présent chapitre. Paragraphe 2. Cette caractéristique de comportement au feu fait l'objet de deux classifications distinctes : - l'une s'exprime en termes de classes et s'applique aux produits de construction dès lors qu'ils relèvent d'une famille objet d'une spécification technique harmonisée ; cette classification est […]",
+      "s": "Arrêté du 25 juin 1980, art. AM 1 à AM 19",
+      "c": "Sécurité incendie ERP",
+      "ev": []
+    },
+    {
+      "t": "Circulations secondaires : largeur minimale 0,60 m, prise en position d'occupation des sièges",
+      "d": "« Circulations secondaires » : « En dérogation aux dispositions de l'article CO 36 (§ 2), les circulations secondaires peuvent avoir une largeur minimale de 0,60 mètre ; cette largeur est prise en position d'occupation des sièges. »",
+      "s": "Arrêté du 25 juin 1980, art. N 7",
+      "c": "ERP type N (restauration)",
+      "ev": []
+    },
+    {
+      "t": "Calcul de l'effectif : restauration assise (1 p/2 m² sur déclaration), debout (2 p/m²), files d'attente (3 p/m²)",
+      "d": "« Calcul de l'effectif » (modifié par arrêté du 7 février 2022) : « L'effectif maximal du public admis, déduction faite des estrades des musiciens et des aménagements fixes autres que les tables et les sièges, est déterminé selon la densité d'occupation suivante : a) (Arrêté du 7 février 2022) « Zones à restauration assise : Selon l'un des deux modes de calcul suivant : - par principe, sur déclaration contrôlée du maitre d'ouvrage ou du chef d'établissement du nombre de places assises dans la limite de 1 personne pour 2 m2 ; - à défaut de cette déclaration, à raison d'une personne par mètre carré. La déclaration doit préciser la capacité d'accueil maximale par niveau » ; b) Zones à […]",
+      "s": "Arrêté du 25 juin 1980, art. N 2",
+      "c": "ERP type N (restauration)",
+      "ev": []
+    },
+    {
+      "t": "Distribution intérieure, cloisonnement et recoupement des circulations",
+      "d": "« Article CO 24 lieu) Caractéristiques des parois verticales et des portes (cloisonnement traditionnel et secteur) § 1. Le cloisonnement traditionnel visé à l'article CO 1 (§ 2) doit être réalisé dans les conditions suivantes. a) Les parois verticales des dégagements et des locaux doivent avoir un degré de résistance au feu défini par le tableau ci-dessous en fonction du degré de stabilité au feu exigé pour la structure du bâtiment ou de l'établissement : DEGRÉ PAROIS PAROIS de stabilité entre locaux et entre locaux accessibles au public au feu exigé dégagements pour la accessibles au structure du public Parois entre locaux accessibles au bâtiment ou public et locaux non accessibles de au […]",
+      "s": "Arrêté du 25 juin 1980, art. CO 23 à CO 26",
+      "c": "Sécurité incendie ERP",
+      "ev": [],
+      "note": "Le principe de cloisonnement traditionnel est déclaré et mis en œuvre : la notice de sécurité §3.5 p.2 le retient, le §3.7 p.3 fixe « Cloison CF 1H » et « Porte PF ½H avec ferme-porte » pour la cuisine, les chambres froides, la réserve, le local déchets et la mezzanine technique, et le plan de sécurité RDC p.9 trace cette enveloppe « CF 1h » ; la cellule de 125 m² n'a ni circulation horizontale encloisonnée à recouper ni compartiment.",
+      "highlight": true,
+      "subject": "Cloisonnement",
+      "provides": "Cloisons CF 1 h et portes PF ½ h autour des locaux à risque.",
+      "providesRef": "Notice de sécurité · § 3.7, p. 3"
+    },
+    {
+      "t": "Éclairage de sécurité (évacuation et ambiance)",
+      "d": "« Article EC 8 Fonctions de l'éclairage de sécurité § 1. L'éclairage de sécurité a deux fonctions : - l'éclairage d'évacuation ; - l'éclairage d'ambiance ou d'anti-panique. § 2. L'éclairage d'évacuation doit permettre à toute personne d'accéder à l'extérieur, en assurant l'éclairage des cheminements, des sorties, des indications de balisage visées à l'article CO 42, des obstacles et des indications de changement de direction. Cette disposition s'applique aux locaux recevant cinquante personnes et plus et aux locaux d'une superficie supérieure à 300 m² en étage et au rez- de-chaussée et 100 m² en sous-sol. § 3. L'éclairage d'ambiance ou d'anti-panique doit être installé dans tout local ou […]",
+      "s": "Arrêté du 25 juin 1980, art. EC 7 à EC 15",
+      "c": "Sécurité incendie ERP",
+      "ev": [],
+      "note": "L'éclairage d'évacuation par BAES est prévu et l'éclairage d'ambiance n'est pas exigé (effectif 45 personnes, ou 36 + 12 = 48 selon le plan, inférieur à 100 en rez-de-chaussée) : la notice de sécurité §9 p.5 prévoit des BAES « conformes à la norme NF C 71-805 », une autonomie d'« 1 heure (flux lumineux résiduel ≥ 45 lm) » et un espacement maximal de 15 m, et le plan de sécurité RDC p.9 place un BAES à la « SORTIE 2UP », en salle, en cuisine, plonge et zone personnel, l'écart mesuré entre le BAES de sortie et celui du fond de salle étant de 10,16 m (≤ 15 m, échelle 1:50).",
+      "highlight": true,
+      "subject": "Éclairage de sécurité",
+      "provides": "BAES d'évacuation, 1 h d'autonomie, 15 m au plus entre deux.",
+      "providesRef": "Notice de sécurité · § 9, p. 5"
+    },
+    {
+      "t": "Moyens d'extinction et extinction automatique à l'aplomb des friteuses ouvertes",
+      "d": "« Moyens d'extinction » : « Les grandes cuisines, les offices de remise en température et chaque îlot de cuisson doivent comporter des moyens d'extinction adaptés aux risques présentés. Dans les grandes cuisines ouvertes et les îlots de cuisson, des dispositifs d'extinction automatique adaptés au feu d'huile doivent être installés à l'aplomb des friteuses ouvertes. »",
+      "s": "Arrêté du 25 juin 1980, art. GC 8",
+      "c": "Sécurité incendie ERP",
+      "ev": [],
+      "note": "La cuisine reçoit des moyens d'extinction adaptés et l'extinction automatique sur friteuses est prévue : le plan de sécurité RDC p.9 place en cuisine deux « EXT.F » (classe F) et deux « EXW/A » (hotte wet-agent), avec un « EXCO2 » juste à côté, et la notice de sécurité §11.3 p.6 impose, si des friteuses sont retenues, un « dispositif d'extinction automatique » classe F au-dessus de chaque cuve avec coupure de l'énergie (NF EN 16282).",
+      "highlight": true,
+      "subject": "Friteuses",
+      "provides": "Extinction automatique classe F au-dessus de chaque cuve.",
+      "providesRef": "Notice de sécurité · § 11.3, p. 6"
+    },
+    {
+      "t": "Ventilation des grandes cuisines isolées : hottes, conduits, coupe-feu de traversée",
+      "d": "« Ventilation des grandes cuisines isolées » : « § 1. Le système de ventilation naturel ou mécanique doit permettre l'amenée d'air et l'évacuation de l'air vicié, des buées et des graisses. L'amenée d'air ne peut être mécanique que si l'évacuation est mécanique. § 2. Le circuit d'évacuation de l'air vicié, des buées et des graisses doit présenter les caractéristiques suivantes : a) Les hottes ou les dispositifs de captation sont placés au-dessus des appareils de cuisson et construits en matériaux classés M0 ou A2-s1, d0 ; b) Les conduits d'évacuation doivent être métalliques et rigides ; c) A l'intérieur du bâtiment et en dehors du volume de la grande cuisine, les conduits et leur gaine […]",
+      "s": "Arrêté du 25 juin 1980, art. GC 10",
+      "c": "Sécurité incendie ERP",
+      "ev": [],
+      "note": "La ventilation décrite pour la cuisine fermée répond à GC 10 : la notice de sécurité §11 p.6 prévoit une extraction mécanique avec amenée d'air asservie, une hotte « en matériau incombustible (inox ou acier) » couvrant tous les appareils avec « filtres à graisse amovibles lavables », et un conduit d'extraction « en acier inoxydable, résistant au feu 1 heure (REI 60 ou EI 60) » jusqu'au local d'extraction en mezzanine R+1 (le tracé n'est pas dessiné, ce qui relève de GC 2, et cette mezzanine reste à confirmer au regard de l'interdiction du centre).",
+      "highlight": true,
+      "subject": "Hotte et extraction",
+      "provides": "Hotte inox et conduit d'extraction coupe-feu 1 h.",
+      "providesRef": "Notice de sécurité · § 11, p. 6"
+    },
+    {
+      "t": "Ventilation des grandes cuisines ouvertes : extraction 400 °C pendant 1 h, commande « évacuation de fumées »",
+      "d": "« Ventilation des grandes cuisines ouvertes » : « § 1. Le système de ventilation doit permettre l'amenée d'air, l'évacuation de l'air vicié, des buées et des graisses ainsi que l'évacuation des fumées en cas d'incendie. Le dispositif d'extraction doit être mécanique. Lorsque l'amenée d'air est mécanique, son fonctionnement doit être asservi à celui de l'extraction. § 2. Le système de ventilation doit présenter les caractéristiques décrites au paragraphe 2 de l'article GC 10 complétées par les dispositions suivantes : a) Les ventilateurs d'extraction doivent assurer leur fonction pendant au moins une heure avec des fumées à 400 °C ; b) Les liaisons entre le ventilateur d'extraction et le […]",
+      "s": "Arrêté du 25 juin 1980, art. GC 11",
+      "c": "Sécurité incendie ERP",
+      "ev": [],
+      "note": "La cuisine est déclarée fermée mais, la mention « Cuisine ouverte » figurant sur les plans, les exigences GC 11 sont déjà reprises : la notice de sécurité §11.4 p.6 prévoit des « Ventilateurs d'extraction aptes à fonctionner pendant 1 heure minimum sous des fumées à 400 °C », ventilateur et conduit M0 ou A2-s1,d0, canalisations CR1 issues du tableau principal et protégées sélectivement, et une commande manuelle dans la cuisine avec plaque « évacuation de fumées » (non repérée sur le plan de sécurité p.9, point relevé en GC 2)."
+    },
+    {
+      "t": "Moyens d'extinction : extincteurs à eau de 6 L (1 pour 200 m²) et extincteurs appropriés",
+      "d": "« Moyens d'extinction » (modifié par arrêté du 22 novembre 2004) : « § 1. La défense contre l'incendie doit être assurée : - soit par des seaux-pompes d'incendie ; - soit par des extincteurs portatifs à eau pulvérisée de 6 litres minimum, judicieusement répartis, avec un minimum d'un appareil pour 200 mètres carrés, et par des extincteurs appropriés aux risques particuliers. § 2. Une installation de RIA (Arrêté du 22 novembre 2004) « DN 19/6 » peut exceptionnellement être demandée par la commission de sécurité : - soit dans les établissements situés dans des zones d'accès particulièrement difficile ou défavorable ; - soit dans les établissements implantés dans des ensembles immobiliers […]",
+      "s": "Arrêté du 25 juin 1980, art. N 16",
+      "c": "ERP type N (restauration)",
+      "ev": [],
+      "note": "Les moyens d'extinction prévus satisfont N 16 : le plan de sécurité RDC p.9 place 2 extincteurs « EXT. » à eau pulvérisée + additif (EP6A) dans la salle et la circulation pour 125 m² (minimum 1 pour 200 m²), complétés par des extincteurs appropriés aux risques particuliers (2 « EXT.F » classe F, 2 « EXW/A » sous hotte, 1 « EXCO2 »), et le plan R+1 p.10 en ajoute 3 en mezzanine, conformément au tableau de la notice de sécurité p.7 (§12.4).",
+      "highlight": true,
+      "subject": "Extincteurs",
+      "provides": "2 extincteurs EP6A en salle, complétés en cuisine (F, CO2).",
+      "providesRef": "Plan de sécurité RDC · p. 9"
+    },
+    {
+      "t": "Appareils de cuisson : immobilisation et bouteilles de butane (13 kg et 1 kg au plus)",
+      "d": "« Conditions d'installation » (modifié par arrêté du 1er septembre 2025) : « § 1. Les appareils doivent être immobilisés à l'exception des petits appareils portables. § 2. Dans les locaux accessibles au public et (Arrêté du 1er septembre 2025) « en complément des dispositions de l'article GZ 6 », il est admis l'utilisation : - d'une bouteille de butane d'au plus 13 kilogrammes sous réserve qu'elle n'alimente qu'un seul appareil et que cette dernière ainsi que le dispositif d'alimentation soient placés hors d'atteinte du public ; - d'une ou plusieurs bouteilles (Arrêté du 1er septembre 2025) « de butane » d'un poids inférieur ou égal à un kilogramme alimentant les petits appareils portables. […]",
+      "s": "Arrêté du 25 juin 1980, art. GC 19",
+      "c": "Sécurité incendie ERP",
+      "ev": [],
+      "note": "Le projet n'utilise ni gaz ni bouteille de butane et ne relève pas de la section VI : la notice de sécurité indique « Aucun appareil à combustion ne sera installé dans l'établissement » (§6.1 p.5), « Sans objet dans le cadre du projet » pour les gaz combustibles (§7 p.5), et traite la cuisine en grande cuisine fermée (GC 9 §1, §11 p.5).",
+      "na": true
+    },
+    {
+      "t": "Caractéristiques des bouches et volets de désenfumage",
+      "d": "Les bouches doivent être obturées par des volets pare-flammes pour les amenées d’air, coupe-feu pour les évacuations, d’un degré de résistance au feu égal à celui des conduits. Ces volets sont fermés en position d’attente. Le rapport de la plus grande à la plus petite dimension d’une bouche doit être inférieur ou égal à 2.",
+      "s": "Arrêté du 25 juin 1980, art. DF 7",
+      "c": "Sécurité incendie ERP",
+      "ev": [],
+      "note": "La cellule n'a aucun désenfumage par bouches raccordées à des conduits : la notice de sécurité §5 p.4 indique qu'« Il n'est pas prévu […] de dispositif de désenfumage spécifique propre à la cellule » (125 m², « inférieure à 300 m² (seuil DF) »), l'extraction de cuisine relevant des articles GC.",
+      "na": true
+    },
+    {
+      "t": "Désenfumage des circulations, escaliers et locaux",
+      "d": "« Article DF 4 Application § 1. Les dispositions du présent chapitre sont applicables aux types d'établissements visés au titre II, livre II, du règlement de sécurité. Elles concernent : - la mise à l'abri des fumées ou le désenfumage des escaliers ; - le désenfumage des circulations horizontales ; - le désenfumage des compartiments : - le désenfumage des locaux. Ces dispositions, le cas échéant, sont précisées par les dispositions particulières propres à chaque type d'établissement. L'instruction technique relative au désenfumage dans les établissements recevant du public décrit les différentes solutions de désenfumage. § 2. Le recours à l'ingénierie du désenfumage est autorisé et doit […]",
+      "s": "Arrêté du 25 juin 1980, art. DF 6",
+      "c": "Sécurité incendie ERP",
+      "ev": [],
+      "note": "Aucun local ni circulation n'atteint les seuils de désenfumage : la cellule de plain-pied au rez-de-chaussée fait 125 m², « inférieure à 300 m² (seuil DF) » (notice de sécurité §5 p.4), sa salle de 66,81 m² s'ouvre sur le mail (plan de sécurité RDC p.9), elle n'a ni sous-sol ni circulation horizontale encloisonnée, et son seul escalier est un escalier de service vers la mezzanine technique non accessible au public (notice §3.7 p.3).",
+      "na": true
+    },
+    {
+      "t": "Production d'eau chaude sanitaire en grande cuisine ou office (≤ 70 kW)",
+      "d": "« Production d'eau chaude sanitaire » : « § 1. En dérogation à l'article CH 26, les appareils de production d'eau chaude sanitaire d'une puissance inférieure ou égale à 70 kW peuvent être installés dans une grande cuisine ou dans un office de remise en température. Les dispositions de l'article CH 6 ne sont pas applicables. § 2. Les appareils de production d'eau chaude sanitaire à circuit de combustion non-étanche ne peuvent être installés ni dans un local ventilé mécaniquement ni dans un local mis en dépression par le système d'évacuation des buées ou des graisses. »",
+      "s": "Arrêté du 25 juin 1980, art. GC 15",
+      "c": "Sécurité incendie ERP",
+      "ev": [],
+      "note": "Aucun appareil de production d'ECS à combustion n'est prévu, la production d'eau chaude étant électrique : la notice de sécurité §6.1 p.5 indique que l'ECS « sera assurée par un équipement électrique dédié » et qu'« Aucun appareil à combustion ne sera installé dans l'établissement » (§7 gaz : « Sans objet »).",
+      "na": true
+    },
+    {
+      "t": "Petits appareils portables en salle ; distribution collective de gaz interdite",
+      "d": "« Petits appareils portables (Arrêté du 10 octobre 2005) » (rédaction issue de l'arrêté du 10 octobre 2005) : « § 1. L'emploi dans les salles de petits appareils portables est autorisé dans les conditions fixées aux articles GC 19 et GC 20. § 2. La distribution collective de gaz, pour alimenter de petits appareils utilisés par le public, est interdite dans les salles. »",
+      "s": "Arrêté du 25 juin 1980, art. N 14",
+      "c": "ERP type N (restauration)",
+      "ev": [],
+      "note": "Le projet ne prévoit ni petits appareils portables en salle ni gaz : la notice de sécurité p.5 indique « Aucun appareil à combustion ne sera installé dans l'établissement » (§6.1) et classe les installations gaz « Sans objet dans le cadre du projet » (§7), et aucune pièce du dossier ne décrit de cuisson à table (recherche « réchaud », « barbecue », « butane », « fondue » sans résultat).",
+      "na": true
+    }
+  ],
+  "coordination": [
+    {
+      "t": "Cohérence des pièces écrites et graphiques du dossier d'autorisation de travaux (AT)",
+      "d": "Les pièces écrites (Cerfa 13824, notice de sécurité, notice d'accessibilité, engagements du maître d'ouvrage) et les pièces graphiques (cartouches, tableau des surfaces, plans de sécurité et d'accessibilité) du dossier de demande d'autorisation de travaux d'un ERP doivent déclarer des informations identiques : identification des intervenants, surfaces, données de classement et équipements.",
+      "s": "Notice de sécurité et plans du dossier d'autorisation de travaux",
+      "c": "Pièces écrites vs pièces graphiques",
+      "ev": []
+    },
+    {
+      "t": "Grandes cuisines : conditions d'isolement (risques moyens, écran 0,50 m, portes)",
+      "d": "« Conditions d'isolement » : « § 1. Une grande cuisine isolée des locaux accessibles au public est classée local à risques moyens et doit répondre aux exigences fixées au § 2 de l'article CO 28. Par dérogation à l'article précité, les portes de communication en va-et-vient entre la grande cuisine et les salles de restauration peuvent être de degré pare-flammes une 1/2 heure ou E 30. § 2. Dans le cas d'une grande cuisine ouverte sur un ou des locaux accessibles au public, l'ensemble du volume constitué par la grande cuisine et ces locaux est classé local à risques moyens au sens de l'article CO 27 et doit répondre aux exigences fixées au § 2 de l'article CO 28. Une grande cuisine ouverte sur […]",
+      "s": "Arrêté du 25 juin 1980, art. GC 9",
+      "c": "Sécurité incendie ERP",
+      "ev": []
+    }
+  ],
+  "programme": [
+    {
+      "t": "Engagement de solidité et pièces de surfaces (C12 à 14)",
+      "d": "« Liste récapitulative des pièces à fournir » (1 page, 05/02/2026) « C12. Lettre d'engagement du preneur sur la conformité et la solidité des ouvrages exécutés dans le cadre des travaux d'aménagement 13. Plan de surface de vente 14. Tableau récapitulatif des surfaces : vente, réserve, locaux sociaux »",
+      "s": "Liste des pièces à fournir du centre, pièces C12 à C14",
+      "c": "Cahier des charges du centre commercial",
+      "ev": []
+    },
+    {
+      "t": "Enseigne en lettres découpées — collées sur le vitrage ou suspendues au plafond",
+      "d": "« À FAIRE — Logo en lettres découpées collées sur le vitrage ou suspendues » Coupes sur entrée des planches de typologie : « ENSEIGNE SUSPENDUE AU PLAFOND ». Page 24 : « Exemples d'enseigne en lettres découpées ».",
+      "s": "Charte vitrine du centre, p. 3 et 24",
+      "c": "Cahier des charges du centre commercial",
+      "ev": []
+    },
+    {
+      "t": "Mezzanine interdite dans le centre — y compris plateforme technique légère au-dessus de la cuisine",
+      "d": "« Il n'est pas possible de construire une mezzanine » (courriel du bailleur du 3 août 2026). « Il n'est pas autorisé de faire une mezzanine dans le centre » (courriel du bailleur du 5 août 2026), en réponse à l'architecte qui proposait une structure légère pour les équipements techniques au-dessus de la cuisine. Le 4 septembre 2026, l'architecte confirme : « nous n'allons pas construire de mezzanine ».",
+      "s": "Échanges avec le bailleur des 3 et 5 août 2026",
+      "c": "Cahier des charges du centre commercial",
+      "ev": []
+    },
+    {
+      "t": "Désenfumage des cellules de moins de 300 m² sur le mail",
+      "d": "« Les boutiques du centre dont la surface est inférieur à 300 m2 se désenfumeront sur le mail. Les boutiques du niveau 93.90 dont la surface est supérieure à 300 m2 seront désenfumées mécaniquement. Le débit de désenfumage sera calculé sur la base de 2,6 m3/s (air à 20°C) par surface de 260 m2 (= 4 x 65 m2), adaptée au maillage du bâtiment. Les vitesses dans les gaines seront limitées à 10 m/s. Pour les boutiques peu profondes ( 20 m au maximum ), la solution gaine coupe-feu 1 heure et trappes de désenfumage (comportant un dispositif d'ouverture en cas de sinistre), à raison d'une trappe pour 260 m2, est acceptable. Pour les boutiques profondes du niveau 93.90 (supérieure à 20 m ), il est […]",
+      "s": "Cahier des charges du centre, désenfumage",
+      "c": "Cahier des charges du centre commercial",
+      "ev": [],
+      "note": "La cellule de 125 m² (moins de 300 m²) se désenfume sur le mail, comme le prévoit le cahier des charges pour toutes les boutiques de moins de 300 m², le désenfumage mécanique ne visant que les boutiques de plus de 300 m² du niveau 93.90 : la notice de sécurité §5 p.4 indique « Il n'est pas prévu […] de dispositif de désenfumage spécifique propre à la cellule », au regard d'une surface « inférieure à 300 m² » et d'une façade « directement en communication avec les volumes du mall » (le niveau 93.90 ou 99.40 de la cellule n'est indiqué nulle part au dossier, mais il ne change pas ce régime pour une surface de 125 m²).",
+      "highlight": true,
+      "subject": "Désenfumage",
+      "provides": "Cellule de 125 m² désenfumée sur le mail du centre.",
+      "providesRef": "Notice de sécurité · § 5, p. 4"
+    },
+    {
+      "t": "Enseignes drapeau formellement interdites",
+      "d": "« q) – LES ENSEIGNES DRAPEAU SONT FORMELLEMENT INTERDITES »",
+      "s": "Charte vitrine du centre, enseignes",
+      "c": "Cahier des charges du centre commercial",
+      "ev": [],
+      "note": "Aucune enseigne drapeau n'est prévue : sur le rendu frontal de façade (Dossier d'aménagement p.11), le logo et les signalétiques (néon vertical, menus) sont tous lisibles de face, donc parallèles à la façade, et aucun élément perpendiculaire au mail n'apparaît ni sur ce rendu ni sur le plan d'aménagement RDC p.6.",
+      "highlight": true,
+      "subject": "Enseignes drapeau",
+      "provides": "Aucune enseigne perpendiculaire au mail.",
+      "providesRef": "Image de façade"
+    },
+    {
+      "t": "Enseignes et inscriptions à texte blanc sur fond vert interdites, sauf signalisation des sorties",
+      "d": "« Toutes les enseignes et inscriptions (lumineuse ou non) à texte blanc sur fond vert sont strictement interdites, sauf pour indiquer des sorties. »",
+      "s": "Charte vitrine du centre, enseignes",
+      "c": "Cahier des charges du centre commercial",
+      "ev": [],
+      "note": "Aucune enseigne ni inscription blanc sur fond vert n'apparaît en dehors du balisage des sorties : les rendus couleur de façade (p.11) et d'aménagement (p.12) du Dossier d'aménagement ne montrent que des visuels rouges, orangés, bleus et blancs, le seul pictogramme blanc sur vert étant le bloc de sortie existant du mail (p.11, à gauche)."
+    },
+    {
+      "t": "Cahier des charges fonctionnel du coordinateur SSI exigé pour les cellules de plus de 300 m²",
+      "d": "« Traitement des dossiers d'aménagement des commerces » (Direction Maintenance & Expertise Technique, 04/02/2026) « Cahier des charges fonctionnelles du coordinateur SSI pour les cellules de + 300 m² »",
+      "s": "Cahier des charges du centre, coordination SSI",
+      "c": "Cahier des charges du centre commercial",
+      "ev": [],
+      "note": "La cellule fait moins de 300 m², le cahier des charges fonctionnel du coordinateur SSI n'est donc pas exigé : la notice de sécurité p.1 indique une « Surface intérieure totale 125 m² », et même en ajoutant les locaux de la mezzanine technique R+1 (15,19 + 9,83 + 13,96 m², plan de sécurité R+1 p.10) la surface reste très en deçà du seuil de 300 m².",
+      "na": true
+    },
+    {
+      "t": "Détection du désenfumage des cellules",
+      "d": "« La détection devra se faire dans les 2 cas, à raison d'une tête de détection minimum par carré de 260 m2 dans les zones non dangereuses (entre les rayonnages), et d'une tête de détection minimum par trame de 8,10 m x 8,10 m pour les zones dangereuses (au-dessus des rayonnages). L'action de ces détecteurs provoquera l'arrêt du groupe de traitement d'air, l'ouverture de la trappe et de la bouche du compartiment correspondant, l'ouverture des trappes de transfert sur le mail, la mise en route du ventilateur de désenfumage, l'envoi d'une alarme au poste de contrôle. »",
+      "s": "Cahier des charges du centre, détection",
+      "c": "Cahier des charges du centre commercial",
+      "ev": [],
+      "note": "La cellule fait 125 m², moins de 300 m², et se désenfume sur le mail sans installation de désenfumage propre, donc sans détection de désenfumage ni asservissements exigés : notice de sécurité §5 p.4, « Il n'est pas prévu […] de dispositif de désenfumage spécifique propre à la cellule » (surface « inférieure à 300 m² ») ; la détection incendie prévue au §12.1 relève du SSI du centre.",
+      "na": true
+    }
+  ]
+}

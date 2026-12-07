@@ -1,0 +1,47 @@
+{
+  "reports": [
+    {
+      "id": "first",
+      "name": "Analyse du dossier AT",
+      "date": "2026-11-27",
+      "status": "published"
+    },
+    {
+      "id": "second",
+      "name": "Analyse avant travaux",
+      "date": "2027-01-20",
+      "status": "waiting_for_documents",
+      "documentsDue": "2027-01-15"
+    }
+  ],
+  "lastStep": {
+    "name": "Analyse avant ouverture",
+    "date": "mars",
+    "start": "2027-03-01",
+    "end": "2027-03-15"
+  },
+  "expert": {
+    "name": "Rachid",
+    "fullName": "Rachid Hentour",
+    "initials": "RH",
+    "role": "Votre expert Freeda",
+    "wordFirstReview": "Le dossier est solide sur l'essentiel : l'éclairage de sécurité, les moyens d'extinction et la ventilation de la cuisine sont bien traités. Trois risques sont à régler avant de déposer l'autorisation de travaux : l'effectif dessiné dépasse 50 personnes, la cuisine est ouverte sur les plans et fermée dans la notice, et la mezzanine refusée par le bailleur est toujours dans le dossier. Les autres risques sont des écarts entre pièces ou avec la charte du centre, simples à reprendre."
+  },
+  "documentsRachidNeeds": {
+    "newRequests": [],
+    "missingAtPreviousCheck": []
+  },
+  "outcomesOutsideThisMilestone": {
+    "verifiedEarlier": [],
+    "notYetInScope": [
+      [
+        "Vos travaux suivent le dossier visé",
+        "Analyse avant travaux · janvier 2027"
+      ],
+      [
+        "Votre restaurant ouvre avec un avis favorable",
+        "Analyse avant ouverture · mars 2027"
+      ]
+    ]
+  }
+}

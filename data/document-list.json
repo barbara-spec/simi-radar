@@ -1,0 +1,20 @@
+[
+  {"name": "PLU – Règlement de la zone 1AUA", "state": "Analysed", "category": "Permis et urbanisme"},
+  {"name": "PC5 – Façades", "state": "Analysed", "category": "Permis et urbanisme"},
+  {"name": "PC5.7 – Façades du local vélos", "state": "Analysed", "category": "Permis et urbanisme"},
+  {"name": "020103 – Plan R+1", "state": "Analysed", "category": "Plans"},
+  {"name": "020107 – Plan de toiture", "state": "Analysed", "category": "Plans"},
+  {"name": "020135 – Coupes bâtiments D, E et F", "state": "Analysed", "category": "Plans"},
+  {"name": "CCTP Lot 14 – Serrurerie", "state": "Analysed", "category": "Pièces écrites"},
+  {"name": "CCTP Lot 21 – VRD", "state": "Analysed", "category": "Pièces écrites"},
+  {"name": "020504 – Plan de revêtements", "state": "Analysed", "category": "Plans"},
+  {"name": "020101 – Plan R-1", "state": "Analysed", "category": "Plans"},
+  {"name": "Note d'hypothèses générales – Structure", "state": "Analysed", "category": "Études techniques"},
+  {"name": "Tableau de finition", "state": "Analysed", "category": "Pièces écrites"},
+  {"name": "Notice descriptive acquéreurs", "state": "Analysed", "category": "Pièces écrites"},
+  {"name": "CCTP Lot 10 – Menuiseries extérieures", "state": "Analysed", "category": "Pièces écrites"},
+  {"name": "CCTP Lot 07 – Couverture", "state": "Analysed", "category": "Pièces écrites"},
+  {"name": "020103 – Plan R+1 (indice A)", "state": "Excluded", "category": "Plans", "reason": "version périmée"},
+  {"name": "CCTP Lot 14 – Serrurerie (second envoi)", "state": "Excluded", "category": "Pièces écrites", "reason": "doublon"},
+  {"name": "Étude acoustique – Annexes", "state": "Excluded", "category": "Études techniques", "reason": "scan illisible"}
+]

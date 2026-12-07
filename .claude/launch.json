@@ -1,0 +1,52 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "dgsc-manuel",
+      "runtimeExecutable": "/Users/barbara/.local/node/bin/node",
+      "runtimeArgs": [
+        "/Users/barbara/Documents/dgsc-manuel/node_modules/vite/bin/vite.js",
+        "/Users/barbara/Documents/dgsc-manuel",
+        "--port",
+        "5173",
+        "--strictPort"
+      ],
+      "port": 5173
+    },
+    {
+      "name": "radar-proto",
+      "runtimeExecutable": "/Users/barbara/.local/node/bin/node",
+      "runtimeArgs": [
+        "/Users/barbara/Documents/client/apps/radar-proto/node_modules/vite/bin/vite.js",
+        "/Users/barbara/Documents/client/apps/radar-proto",
+        "--port",
+        "5176",
+        "--strictPort"
+      ],
+      "port": 5176
+    },
+    {
+      "name": "radar-reference-build",
+      "runtimeExecutable": "/usr/bin/python3",
+      "runtimeArgs": [
+        "-I",
+        "/private/tmp/claude-501/-Users-barbara--claude-spares-spare-0UBlWz/6a3a04a5-7676-47f3-902f-a61f060396fb/scratchpad/spa_server.py",
+        "/private/tmp/claude-501/-Users-barbara--claude-spares-spare-0UBlWz/6a3a04a5-7676-47f3-902f-a61f060396fb/scratchpad/refsite",
+        "5177"
+      ],
+      "port": 5177
+    },
+    {
+      "name": "radar-client-test",
+      "runtimeExecutable": "/Users/barbara/.local/node/bin/node",
+      "runtimeArgs": [
+        "/Users/barbara/Documents/client/apps/radar-client-test/node_modules/vite/bin/vite.js",
+        "/Users/barbara/Documents/client/apps/radar-client-test",
+        "--port",
+        "5178",
+        "--strictPort"
+      ],
+      "port": 5178
+    }
+  ]
+}
